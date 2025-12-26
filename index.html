@@ -1,0 +1,1591 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Manuel d’utilisation — Infinite Aura</title>
+
+  <!-- App / Site Icon (Infinite Aura) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/favicon-16x16.png">
+  <link rel="shortcut icon" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/favicon.ico">
+
+  <meta name="theme-color" content="#0b0c10">
+  <meta name="msapplication-TileColor" content="#0b0c10">
+
+  <style>
+    :root{
+      --bg: #0b0c10;
+      --surface: rgba(255,255,255,.05);
+      --surface2: rgba(255,255,255,.08);
+      --text: rgba(255,255,255,.93);
+      --muted: rgba(255,255,255,.72);
+      --border: rgba(255,255,255,.12);
+      --accent: #7c5cff;
+      --accent2: #25d366;
+      --shadow: 0 16px 40px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1120px;
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+
+      --pad: clamp(14px, 1.6vw, 22px);
+      --gap: clamp(12px, 1.4vw, 18px);
+    }
+
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg: #f6f7fb;
+        --surface: rgba(0,0,0,.045);
+        --surface2: rgba(0,0,0,.065);
+        --text: rgba(0,0,0,.92);
+        --muted: rgba(0,0,0,.64);
+        --border: rgba(0,0,0,.12);
+        --shadow: 0 14px 34px rgba(0,0,0,.12);
+      }
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    html{ scroll-behavior:smooth; }
+
+    body{
+      margin:0;
+      font-family: var(--sans);
+      color: var(--text);
+      line-height: 1.9;
+      background:
+        radial-gradient(900px 650px at 15% -10%, rgba(124,92,255,.30), transparent 60%),
+        radial-gradient(800px 600px at 100% 10%, rgba(37,211,102,.16), transparent 60%),
+        var(--bg);
+    }
+
+    a{ color: var(--accent); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+
+    :focus-visible{
+      outline: 3px solid rgba(124,92,255,.55);
+      outline-offset: 3px;
+      border-radius: 12px;
+    }
+
+    .skip{
+      position:absolute;
+      top:-60px;
+      left:16px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      padding:10px 12px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      transition: top .2s ease;
+      z-index: 50;
+    }
+    .skip:focus{ top: 14px; }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px 16px 70px;
+    }
+
+    header.hero{
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius) + 8px);
+      background: linear-gradient(135deg, rgba(124,92,255,.22), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      padding: calc(var(--pad) + 6px);
+      position: relative;
+      overflow: hidden;
+    }
+    header.hero::after{
+      content:"";
+      position:absolute;
+      inset:-60px -70px auto auto;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.26), transparent 55%);
+      transform: rotate(18deg);
+      pointer-events:none;
+      filter: blur(.2px);
+    }
+
+    .brand{
+      display:flex;
+      gap: 14px;
+      align-items:flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .brand h1{
+      margin: 0;
+      font-size: clamp(22px, 2.6vw, 36px);
+      letter-spacing: .2px;
+      line-height: 1.25;
+    }
+
+    .meta{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items:center;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .pill{
+      display:inline-flex;
+      gap: 8px;
+      align-items:center;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,.03);
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+    }
+
+    .btnRow{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items:center;
+      margin-top: 4px;
+    }
+
+    button{
+      font-family: inherit;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      backdrop-filter: blur(8px);
+    }
+    button:hover{
+      background: rgba(255,255,255,.08);
+      border-color: rgba(255,255,255,.18);
+      transform: translateY(-1px);
+    }
+    button:active{ transform: translateY(0); }
+
+    .muted{ color: var(--muted); }
+    .small{ font-size: 13px; color: var(--muted); }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: var(--gap);
+      margin-top: var(--gap);
+      align-items:start;
+    }
+    @media (min-width: 980px){
+      .grid{ grid-template-columns: 360px 1fr; }
+    }
+
+    .card{
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .card-h{
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255,255,255,.02);
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-h h2{
+      margin: 0;
+      font-size: 16px;
+      color: var(--text);
+      letter-spacing: .2px;
+    }
+
+    .card-b{ padding: 14px; }
+
+    .tocWrap{
+      position: relative;
+    }
+
+    @media (min-width: 980px){
+      .tocWrap{
+        position: sticky;
+        top: 18px;
+        max-height: calc(100vh - 36px);
+        overflow: auto;
+        scrollbar-width: thin;
+      }
+    }
+
+    .toc a{
+      display:flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      color: var(--text);
+      border: 1px solid transparent;
+      transition: background .12s ease, border-color .12s ease, transform .12s ease;
+    }
+    .toc a:hover{
+      background: var(--surface2);
+      border-color: var(--border);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .toc a.active{
+      background: rgba(124,92,255,.16);
+      border-color: rgba(124,92,255,.35);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.10) inset;
+    }
+
+    main article{ padding: 16px; }
+
+    .prose{
+      max-width: 78ch;
+      margin-inline: auto;
+      padding-bottom: 4px;
+    }
+
+    details.policy-sec{
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      scroll-margin-top: 96px;
+    }
+    details.policy-sec:last-child{
+      border-bottom: none;
+      padding-bottom: 6px;
+    }
+
+    details.policy-sec > summary{
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+
+      padding: 12px 12px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      transition: background .12s ease, transform .12s ease, border-color .12s ease;
+    }
+
+    details.policy-sec > summary:hover{
+      background: var(--surface2);
+      border-color: rgba(255,255,255,.18);
+      transform: translateY(-1px);
+    }
+
+    details.policy-sec > summary::-webkit-details-marker{ display:none; }
+
+    details.policy-sec > summary .title{
+      font-size: clamp(18px, 1.5vw, 20px);
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: .15px;
+      margin: 0;
+    }
+
+    details.policy-sec > summary::after{
+      content: "▾";
+      font-size: 18px;
+      opacity: .8;
+      transform: translateY(-1px);
+      transition: transform .14s ease;
+    }
+
+    details.policy-sec[open] > summary{
+      background: rgba(124,92,255,.10);
+      border-color: rgba(124,92,255,.35);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.10) inset;
+      transform: none;
+    }
+
+    details.policy-sec[open] > summary::after{
+      transform: rotate(180deg);
+    }
+
+    details.policy-sec .sec-body{
+      padding: 12px 4px 6px;
+    }
+
+    h3{
+      margin: 0 0 10px;
+      font-size: clamp(18px, 1.5vw, 20px);
+      line-height: 1.35;
+      letter-spacing: .15px;
+    }
+
+    p{ margin: 0 0 10px; }
+
+    ul,ol{
+      margin: 10px 0;
+      padding: 0 0 0 18px;
+    }
+    li{ margin: 8px 0; }
+
+    code{
+      font-family: var(--mono);
+      font-size: 0.92em;
+      padding: 2px 6px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      direction: ltr;
+      unicode-bidi: plaintext;
+    }
+
+    .callout{
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+    .callout strong{ display:block; margin-bottom: 6px; }
+
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 13px;
+      margin: 4px 6px 4px 0;
+      white-space: nowrap;
+    }
+    .badge i{
+      width: 10px; height: 10px; border-radius: 999px; display:inline-block;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.16);
+    }
+    .badge.ok i{ background: #25d366; box-shadow: 0 0 0 4px rgba(37,211,102,.15); }
+    .badge.warn i{ background: #ffb020; box-shadow: 0 0 0 4px rgba(255,176,32,.15); }
+    .badge.bad i{ background: #ff4d4f; box-shadow: 0 0 0 4px rgba(255,77,79,.15); }
+
+    .prose details:not(.policy-sec){
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      padding: 10px 12px;
+      margin: 12px 0;
+    }
+    .prose details[open]:not(.policy-sec){
+      background: rgba(255,255,255,.04);
+    }
+    .prose details:not(.policy-sec) > summary{
+      cursor:pointer;
+      font-weight: 700;
+      color: var(--text);
+      list-style: none;
+    }
+    .prose details:not(.policy-sec) > summary::-webkit-details-marker{ display:none; }
+
+    .hr{
+      height: 1px;
+      background: var(--border);
+      margin: 12px 0;
+    }
+
+    .footer{
+      margin-top: var(--gap);
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 14px;
+      backdrop-filter: blur(10px);
+    }
+
+    .tocMobile{ display:none; }
+    @media (max-width: 979px){
+      .tocMobile{ display:block; margin-top: var(--gap); }
+      .tocDesktop{ display:none; }
+      main article{ padding: 14px; }
+    }
+
+    @media print{
+      body{ background:#fff; color:#000; }
+      .card, header.hero, .footer{ box-shadow:none; }
+      a{ color:#000; text-decoration: underline; }
+      .btnRow, .skip{ display:none; }
+      .tocDesktop{ display:none; }
+      .tocMobile{ display:none; }
+      .prose{ max-width: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      html{ scroll-behavior:auto; }
+      button, .toc a{ transition:none; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#content">Aller au contenu</a>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <div>
+          <h1>Manuel d’utilisation — Infinite Aura</h1>
+          <div class="meta">
+            <span class="pill">Dernière mise à jour : <strong id="lastUpdated">26 décembre 2025</strong></span>
+            <span class="pill">Version du manuel : <strong>v1</strong></span>
+          </div>
+        </div>
+
+        <div class="btnRow">
+          <button type="button" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+          <button type="button" onclick="toggleAll(true)">Tout ouvrir</button>
+          <button type="button" onclick="toggleAll(false)">Tout fermer</button>
+        </div>
+      </div>
+
+      <p class="muted" style="margin-top:12px">
+        Ce manuel explique <strong>étape par étape</strong> comment utiliser les écrans et fonctionnalités principales
+        de <strong>Infinite Aura</strong> tels qu’implémentés dans le projet
+        (Inscription + vérification Email OTP, Annuaire des centres + réservation, Gestion des réservations côté centre,
+        Publication/Masquage de la fiche publique, Performance et Archive).
+      </p>
+    </header>
+
+    <!-- Mobile TOC -->
+    <details class="card tocMobile">
+      <summary class="card-h" style="user-select:none">
+        <h2 style="margin:0; font-size:16px">Sommaire rapide</h2>
+        <span class="small">Appuyez pour ouvrir</span>
+      </summary>
+      <div class="card-b toc" id="tocMobile">
+        <a href="#s1">1) Vue d’ensemble & rôles</a>
+        <a href="#s2">2) Exigences & autorisations</a>
+        <a href="#s3">3) Créer un compte</a>
+        <a href="#s3a">3-A) Vérification Email OTP</a>
+        <a href="#s3b">3-B) Documents de vérification (Centre)</a>
+        <a href="#s4">4) Connexion & réinitialisation du mot de passe</a>
+        <a href="#s5">5) Individus : ajouter & gérer</a>
+        <a href="#s5a">5-A) Créer une nouvelle session</a>
+        <a href="#s5b">5-B) Résultats de session</a>
+        <a href="#s5c">5-C) Tuteur : annuaire des centres & demande de réservation</a>
+        <a href="#s5d">5-D) Tuteur : suivre les réservations & répondre à un report</a>
+        <a href="#s6">6) Centre : gestion du centre & archive</a>
+        <a href="#s6a">6-A) Centre : fiche publique (Publier/Masquer)</a>
+        <a href="#s7">7) Centre : gestion des réservations (Approuver/Rejeter/Reporter)</a>
+        <a href="#s8">8) Centre : écran de performance</a>
+        <a href="#s9">9) Centre : archive</a>
+        <a href="#s10">10) Admin : demandes des centres & vérification</a>
+        <a href="#s11">11) Sous-admin : gestion par pays</a>
+        <a href="#s12">12) Notifications</a>
+        <a href="#s13">13) Corrections rapides & support</a>
+      </div>
+    </details>
+
+    <div class="grid">
+      <!-- Desktop TOC -->
+      <aside class="card tocDesktop">
+        <div class="card-h">
+          <h2>Sommaire rapide</h2>
+          <span class="small">Cliquer pour aller</span>
+        </div>
+        <div class="card-b toc tocWrap" id="toc">
+          <a href="#s1">1) Vue d’ensemble & rôles</a>
+          <a href="#s2">2) Exigences & autorisations</a>
+          <a href="#s3">3) Créer un compte</a>
+          <a href="#s3a">3-A) Vérification Email OTP</a>
+          <a href="#s3b">3-B) Documents de vérification (Centre)</a>
+          <a href="#s4">4) Connexion & réinitialisation du mot de passe</a>
+          <a href="#s5">5) Individus : ajouter & gérer</a>
+          <a href="#s5a">5-A) Créer une nouvelle session</a>
+          <a href="#s5b">5-B) Résultats de session</a>
+          <a href="#s5c">5-C) Tuteur : annuaire des centres & demande de réservation</a>
+          <a href="#s5d">5-D) Tuteur : suivre les réservations & répondre à un report</a>
+          <a href="#s6">6) Centre : gestion du centre & archive</a>
+          <a href="#s6a">6-A) Centre : fiche publique (Publier/Masquer)</a>
+          <a href="#s7">7) Centre : gestion des réservations (Approuver/Rejeter/Reporter)</a>
+          <a href="#s8">8) Centre : écran de performance</a>
+          <a href="#s9">9) Centre : archive</a>
+          <a href="#s10">10) Admin : demandes des centres & vérification</a>
+          <a href="#s11">11) Sous-admin : gestion par pays</a>
+          <a href="#s12">12) Notifications</a>
+          <a href="#s13">13) Corrections rapides & support</a>
+        </div>
+      </aside>
+
+      <!-- CONTENT -->
+      <main class="card" id="content">
+        <div class="card-h">
+          <h2>Texte du manuel</h2>
+        </div>
+
+        <article>
+          <div class="prose">
+
+            <!-- ===================== MANUAL SECTIONS (Accordion) ===================== -->
+
+            <details class="policy-sec" id="s1">
+              <summary><span class="title">1) Vue d’ensemble & rôles</span></summary>
+              <div class="sec-body">
+                <p>
+                  <strong>Infinite Aura</strong> prend en charge la gestion des comptes et la collaboration entre différentes parties
+                  (Tuteur / Centre / Formateur / Administration). Certaines fonctionnalités s’affichent selon le <strong>rôle du compte</strong>.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Tuteur</span>
+                  <span class="badge"><i></i>Centre</span>
+                  <span class="badge"><i></i>Formateur</span>
+                  <span class="badge"><i></i>Admin / Sous-admin</span>
+                </p>
+
+                <div class="callout">
+                  <strong>Important</strong>
+                  <p class="muted" style="margin:0">
+                    Les comptes <strong>Centre</strong> utilisent un workflow interne de vérification :
+                    <code>verification status peut être : en attente / approuvé / rejeté</code>.
+                    En cas de rejet, le système peut autoriser le re-téléversement des documents selon les réglages admin.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s2">
+              <summary><span class="title">2) Exigences & autorisations</span></summary>
+              <div class="sec-body">
+                <ol>
+                  <li>Installez l’application sur Android.</li>
+                  <li>Sélectionnez la langue (Arabe / Anglais / Espagnol / Français / Hindi / Chinois).</li>
+                  <li>Des autorisations peuvent apparaître selon l’usage :
+                    <ul>
+                      <li><strong>Notifications</strong> : pour recevoir les mises à jour de réservation.</li>
+                      <li><strong>Localisation</strong> (Centres) : pour remplir automatiquement un lien Google Maps lors de la création de la fiche publique.</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <details>
+                  <summary>Quand ai-je besoin de la localisation ?</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Uniquement si vous appuyez sur <strong>Utiliser la position actuelle</strong> dans la page publique du centre
+                    pour générer automatiquement un lien Google Maps. Vous pouvez aussi coller un lien Maps manuellement sans autoriser la localisation.
+                  </p>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s3">
+              <summary><span class="title">3) Créer un compte</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Depuis l’écran d’inscription</span></p>
+                <ol>
+                  <li>Ouvrez <strong>Créer un compte</strong>.</li>
+                  <li>Renseignez les informations de base :
+                    <ul>
+                      <li>Nom (nom du tuteur ou nom du centre selon le type de compte).</li>
+                      <li>Adresse e-mail.</li>
+                      <li>Mot de passe.</li>
+                      <li>Sélectionnez <strong>Pays / Indicatif</strong> (important pour les centres).</li>
+                    </ul>
+                  </li>
+                  <li>Sélectionnez le type de compte :
+                    <ul>
+                      <li><strong>Tuteur</strong>.</li>
+                      <li><strong>Centre</strong> — nécessite des documents de vérification (voir section 3-B).</li>
+                    </ul>
+                  </li>
+                  <li>Effectuez d’abord la <strong>vérification Email OTP</strong> (voir section 3-A).</li>
+                  <li>Après validation OTP, appuyez sur <strong>S’inscrire</strong> pour terminer la création du compte.</li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Note</strong>
+                  <p class="muted" style="margin:0">
+                    L’application empêche de finaliser l’inscription tant que la vérification OTP n’est pas effectuée
+                    (le bouton S’inscrire reste désactivé jusqu’au succès OTP).
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s3a">
+              <summary><span class="title">3-A) Vérification Email OTP (utilisée pour Inscription & Connexion)</span></summary>
+              <div class="sec-body">
+                <p>
+                  Le système utilise un code OTP à 6 chiffres envoyé par e-mail.
+                  Le même principe OTP est également utilisé avant la connexion (sécurité supplémentaire).
+                </p>
+
+                <ol>
+                  <li>Saisissez correctement votre e-mail.</li>
+                  <li>Appuyez sur <strong>Envoyer OTP</strong>.</li>
+                  <li>Vérifiez votre boîte mail (Réception / Spam) pour le code à 6 chiffres.</li>
+                  <li>Une fenêtre OTP s’affiche (ex. <strong>Vérification e-mail</strong>) :
+                    <ul>
+                      <li>Saisissez le code à 6 chiffres.</li>
+                      <li>Appuyez sur <strong>Vérifier</strong>.</li>
+                      <li>Si le code est incorrect/expiré : message possible « Code invalide ou expiré ».</li>
+                    </ul>
+                  </li>
+                  <li>En cas de succès : la fenêtre se ferme et la vérification est validée.</li>
+                </ol>
+
+                <details>
+                  <summary>Problèmes OTP courants</summary>
+                  <div class="hr"></div>
+                  <ul>
+                    <li>Code non reçu : attendez une minute, vérifiez Spam et confirmez l’e-mail.</li>
+                    <li>Code ne fonctionne pas : renvoyez et utilisez uniquement le <strong>dernier</strong> code.</li>
+                    <li>Ne fermez pas la fenêtre OTP avant validation, sinon le processus est annulé.</li>
+                  </ul>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s3b">
+              <summary><span class="title">3-B) Documents de vérification (Centres uniquement)</span></summary>
+              <div class="sec-body">
+                <p>
+                  Lorsque vous choisissez le type de compte <strong>Centre</strong>, l’application vous demande de téléverser des documents
+                  prouvant la légitimité du centre. Admin/Sous-admin examine ces documents pour approuver ou rejeter.
+                </p>
+
+                <ol>
+                  <li>Sur l’écran d’inscription, après avoir sélectionné <strong>Centre</strong>, vous verrez <strong>Documents de vérification du centre</strong>.</li>
+                  <li>Appuyez sur téléverser et sélectionnez des fichiers depuis votre appareil.</li>
+                  <li>Contraintes implémentées dans l’application :
+                    <ul>
+                      <li>Types acceptés : généralement PDF / images (selon le sélecteur de fichiers).</li>
+                      <li>Taille maximale : <strong>50 Mo</strong> par fichier.</li>
+                    </ul>
+                  </li>
+                  <li>Après sélection : une liste des fichiers choisis/téléversés s’affiche.</li>
+                  <li>Terminez l’inscription après succès OTP.</li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Avertissement</strong>
+                  <p class="muted" style="margin:0">
+                    Si le téléversement des documents échoue durant l’inscription, le système peut annuler/supprimer le nouveau compte
+                    pour éviter de créer un centre sans documents.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s4">
+              <summary><span class="title">4) Connexion & réinitialisation du mot de passe</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Connexion</span> <span class="badge warn"><i></i>OTP avant connexion</span></p>
+
+                <ol>
+                  <li>Ouvrez <strong>Connexion</strong>.</li>
+                  <li>Saisissez e-mail et mot de passe.</li>
+                  <li>Avant la connexion, l’<strong>OTP e-mail</strong> démarre :
+                    <ul>
+                      <li>Un code est envoyé à votre e-mail.</li>
+                      <li>Saisissez le code dans la fenêtre et validez.</li>
+                    </ul>
+                  </li>
+                  <li>Après succès OTP, l’application vous connecte via e-mail/mot de passe.</li>
+                </ol>
+
+                <details>
+                  <summary>Mot de passe oublié ?</summary>
+                  <div class="hr"></div>
+                  <ol>
+                    <li>Sur l’écran de connexion, choisissez <strong>Mot de passe oublié</strong>.</li>
+                    <li>Saisissez votre e-mail.</li>
+                    <li>Vous recevrez un e-mail de réinitialisation.</li>
+                  </ol>
+                  <p class="muted">(La réinitialisation est gérée via Firebase Auth.)</p>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s5">
+              <summary><span class="title">5) Individus : ajouter & gérer</span></summary>
+              <div class="sec-body">
+                <p>
+                  L’écran <strong>Individus</strong> est le point de départ pour gérer les individus dans le projet.
+                  Depuis cet écran, vous pouvez <strong>ajouter un individu</strong>, ouvrir son profil, voir ses sessions, et
+                  (pour les comptes Centre) <strong>planifier une prochaine session</strong>.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Liste des individus</span>
+                  <span class="badge ok"><i></i>Ajouter un individu</span>
+                  <span class="badge warn"><i></i>Session à venir</span>
+                </p>
+
+                <h3>D’abord : consulter la liste</h3>
+                <ol>
+                  <li>Ouvrez <strong>Individus</strong>.</li>
+                  <li>Vous verrez une liste d’individus enregistrés.</li>
+                  <li>Appuyez sur une carte pour ouvrir <strong>Détails de l’individu</strong>.</li>
+                </ol>
+
+                <h3>Ensuite : ajouter un nouvel individu</h3>
+                <ol>
+                  <li>Depuis la liste, appuyez sur <strong>+</strong> ou <strong>Ajouter</strong>.</li>
+                  <li>Renseignez les données :
+                    <ul>
+                      <li><strong>Prénom</strong> et <strong>Nom</strong> (obligatoires).</li>
+                      <li><strong>Genre</strong> (Homme/Femme).</li>
+                      <li><strong>Date de naissance</strong> (sélectionner une date).</li>
+                      <li><strong>Notes</strong> (optionnel).</li>
+                    </ul>
+                  </li>
+                  <li>(Optionnel) Ajouter une photo de profil :
+                    <ul>
+                      <li><strong>Caméra</strong> ou <strong>Galerie</strong>.</li>
+                    </ul>
+                  </li>
+                  <li>(Optionnel) Infos du tuteur :
+                    <ul>
+                      <li><strong>Nom du tuteur</strong> / <strong>Lien</strong> / <strong>E-mail du tuteur</strong></li>
+                    </ul>
+                  </li>
+                  <li>Appuyez sur <strong>Enregistrer</strong>.</li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Lien avec le projet</strong>
+                  <p class="muted" style="margin:0">
+                    Si vous téléversez une photo d’individu, elle apparaîtra ensuite dans l’écran profil de l’individu.
+                    La fiche individu est la base de toutes les sessions et résultats.
+                  </p>
+                </div>
+
+                <h3>Enfin : ouvrir une fiche individu (détails / profil)</h3>
+                <ol>
+                  <li>Appuyez sur la carte de l’individu.</li>
+                  <li>Dans <strong>Détails de l’individu</strong> vous trouverez des actions rapides :
+                    <ul>
+                      <li><strong>Démarrer une nouvelle session</strong> (voir 5-A).</li>
+                      <li><strong>Statut</strong> (si activé).</li>
+                      <li><strong>Ouvrir le profil</strong> (infos + photo).</li>
+                    </ul>
+                  </li>
+                  <li>En dessous : une liste de <strong>sessions</strong> ; appuyez sur une session pour ouvrir <strong>Résultats</strong> (voir 5-B).</li>
+                </ol>
+
+                <details>
+                  <summary>Fonction Centre : planifier une session à venir</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Depuis la liste des individus (connecté en tant que <strong>Centre</strong>), vous pouvez utiliser
+                    <strong>Planifier la prochaine session</strong> :
+                  </p>
+                  <ol>
+                    <li>Appuyez sur <strong>Planifier la prochaine session</strong> sur la carte.</li>
+                    <li>Choisissez la <strong>date</strong>, puis l’<strong>heure</strong>.</li>
+                    <li>Appuyez sur <strong>Enregistrer</strong>.</li>
+                  </ol>
+                  <p class="muted" style="margin:0">
+                    L’heure est enregistrée dans la fiche individu sous <code>next_session_at</code>.
+                  </p>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s5a">
+              <summary><span class="title">5-A) Créer une nouvelle session</span></summary>
+              <div class="sec-body">
+                <p>
+                  <strong>Nouvelle session</strong> est l’écran central d’évaluation du projet.
+                  Une session inclut une <strong>photo</strong>, des <strong>réponses au questionnaire</strong>, et (optionnel) des <strong>thérapies</strong> et <strong>activités</strong>.
+                  Lors de l’enregistrement, les scores sont calculés et l’écran de résultats s’ouvre.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Analyse photo</span>
+                  <span class="badge"><i></i>Questionnaire</span>
+                  <span class="badge bad"><i></i>Activités</span>
+                  <span class="badge ok"><i></i>Analyser & enregistrer</span>
+                </p>
+
+                <div class="callout">
+                  <strong>Comment accéder à cet écran ?</strong>
+                  <p class="muted" style="margin:0">
+                    Depuis <strong>Détails de l’individu</strong>, appuyez sur <strong>Démarrer une nouvelle session</strong>.
+                  </p>
+                </div>
+
+                <h3>1) Ajouter une photo de session (requise pour l’analyse photo)</h3>
+                <ol>
+                  <li>Appuyez sur <strong>Capturer une photo</strong>.</li>
+                  <li>Choisissez : <strong>Caméra</strong> ou <strong>Galerie</strong>.</li>
+                  <li>Après sélection, le système analyse la photo.</li>
+                </ol>
+
+                <details>
+                  <summary>Et si aucun visage n’est détecté ?</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Si l’image ne contient pas un visage clair, vous pouvez voir « Aucun visage détecté ».
+                    Choisissez une autre photo ou prenez une photo plus nette.
+                  </p>
+                </details>
+
+                <h3>2) Remplir le questionnaire</h3>
+                <ol>
+                  <li>Vous verrez une liste de questions.</li>
+                  <li>Pour chaque question, choisissez une note de 1 à 5.</li>
+                  <li>Complétez toutes les questions requises pour des résultats plus précis.</li>
+                </ol>
+
+                <h3>3) (Optionnel) Ajouter des thérapies à la session</h3>
+                <ol>
+                  <li>Ouvrez <strong>Thérapies</strong>.</li>
+                  <li>Activez une thérapie (interrupteur) pour l’inclure.</li>
+                  <li>Pour chaque thérapie, vous pouvez saisir :
+                    <ul>
+                      <li><strong>Objectif</strong></li>
+                      <li><strong>Notes</strong></li>
+                      <li><strong>Efficacité</strong> (1–5)</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <h3>4) Ajouter des activités</h3>
+                <ol>
+                  <li>Dans <strong>Activités</strong>, choisissez une activité.</li>
+                  <li>Définissez :
+                    <ul>
+                      <li><strong>Répétitions par jour</strong></li>
+                      <li><strong>Notes</strong> (optionnel)</li>
+                    </ul>
+                  </li>
+                  <li>Appuyez sur <strong>Ajouter l’activité</strong> pour l’ajouter à la liste.</li>
+                  <li>Vous pouvez supprimer une activité si nécessaire.</li>
+                </ol>
+
+                <h3>5) Enregistrer et ouvrir les résultats</h3>
+                <ol>
+                  <li>Appuyez sur <strong>Analyser</strong>.</li>
+                  <li>La session est enregistrée avec des scores :
+                    <ul>
+                      <li><strong>Score photo</strong></li>
+                      <li><strong>Score questionnaire</strong></li>
+                      <li><strong>Score activités</strong></li>
+                      <li><strong>Score combiné</strong></li>
+                    </ul>
+                  </li>
+                  <li>Après l’enregistrement, vous êtes redirigé vers <strong>Résultats de session</strong>.</li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Note de sécurité (liée au projet)</strong>
+                  <p class="muted" style="margin:0">
+                    La photo de session et les réponses du questionnaire sont gérées de manière sécurisée dans le projet
+                    (chiffrement/déchiffrement pour les utilisateurs autorisés). Un léger temps de chargement peut apparaître à l’ouverture.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s5b">
+              <summary><span class="title">5-B) Résultats de session</span></summary>
+              <div class="sec-body">
+                <p>
+                  <strong>Résultats de session</strong> affiche les détails après l’enregistrement : scores, photo (si disponible),
+                  et réponses au questionnaire en mode <strong>lecture seule</strong>, ainsi que les thérapies et activités enregistrées.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Résultats</span>
+                  <span class="badge"><i></i>Photo de session</span>
+                  <span class="badge warn"><i></i>Réponses du questionnaire</span>
+                  <span class="badge ok"><i></i>Thérapies &amp; activités</span>
+                </p>
+
+                <h3>Comment ouvrir les résultats ?</h3>
+                <ol>
+                  <li>Ouvrez <strong>Détails de l’individu</strong>.</li>
+                  <li>Dans la liste des sessions, appuyez sur une session.</li>
+                  <li><strong>Résultats de session</strong> s’ouvre.</li>
+                </ol>
+
+                <h3>Que verrez-vous ?</h3>
+                <ol>
+                  <li><strong>En haut</strong> : date/heure et résumé rapide.</li>
+                  <li><strong>Scores</strong> : Photo / Questionnaire / Activités / Combiné (0 à 100).</li>
+                  <li><strong>Photo</strong> (si enregistrée) : affichée après chargement et déchiffrement (utilisateurs autorisés).</li>
+                  <li><strong>Réponses</strong> : affichées par question (1–5) avec un cadenas <strong>🔒</strong> (lecture seule).</li>
+                  <li><strong>Thérapies</strong> : objectif, notes, efficacité.</li>
+                  <li><strong>Activités</strong> : répétitions/jour et notes.</li>
+                </ol>
+
+                <details>
+                  <summary>Pourquoi la photo ne s’affiche parfois pas ?</summary>
+                  <div class="hr"></div>
+                  <ul>
+                    <li class="muted">La session a pu être enregistrée sans photo.</li>
+                    <li class="muted">Un délai peut exister pendant le chargement/déchiffrement.</li>
+                    <li class="muted">Le compte actuel peut ne pas avoir les droits/la clé pour l’afficher (logique de partage).</li>
+                  </ul>
+                </details>
+
+                <div class="callout">
+                  <strong>Lien des résultats avec les autres écrans</strong>
+                  <p class="muted" style="margin:0">
+                    Les résultats sont accessibles depuis <strong>Détails de l’individu</strong> (liste des sessions)
+                    et peuvent être utilisés ensuite par des résumés de <strong>statut</strong> et des analyses de performance.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s5c">
+              <summary><span class="title">5-C) Tuteur : annuaire des centres & envoyer une demande de réservation</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Annuaire des centres</span> <span class="badge ok"><i></i>Demandes</span></p>
+
+                <ol>
+                  <li>Ouvrez <strong>Annuaire des centres</strong>.</li>
+                  <li>Sélectionnez un pays et utilisez la recherche pour filtrer.</li>
+                  <li>Vous verrez des cartes de centre avec les données publiées (description/adresse/téléphone/liens/maps… selon le centre).</li>
+                  <li>Appuyez sur <strong>Contacter</strong> pour voir les options :
+                    <ul>
+                      <li>Appeler</li>
+                      <li>Localisation (si disponible)</li>
+                      <li>Ouvrir Google Maps</li>
+                    </ul>
+                  </li>
+                  <li>Pour envoyer une demande : appuyez sur <strong>Demande de réservation</strong> sur la carte du centre.</li>
+                  <li>Remplissez la demande :
+                    <ul>
+                      <li><strong>Heure souhaitée</strong> : choisir la date puis l’heure.</li>
+                      <li><strong>Durée</strong> : <code>30 / 45 / 60 / 90 / 120</code> minutes.</li>
+                      <li><strong>Message</strong> : décrivez votre besoin.</li>
+                    </ul>
+                  </li>
+                  <li>Appuyez sur <strong>Envoyer</strong>. La demande passe en <strong>En attente</strong>.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s5d">
+              <summary><span class="title">5-D) Tuteur : suivre les réservations & répondre à un report</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Mes réservations</span> <span class="badge warn"><i></i>Action requise</span></p>
+
+                <ol>
+                  <li>Ouvrez <strong>Mes réservations</strong>.</li>
+                  <li>Onglets principaux :
+                    <ul>
+                      <li><strong>En attente</strong> : en attente de réponse du centre.</li>
+                      <li><strong>Action requise</strong> : le centre a proposé une nouvelle heure.</li>
+                      <li><strong>Approuvées</strong> : rendez-vous confirmés.</li>
+                    </ul>
+                  </li>
+                  <li>Dans <strong>Action requise</strong> :
+                    <ul>
+                      <li>Vérifiez la nouvelle heure proposée et l’ancienne (si affichée).</li>
+                      <li>Appuyez sur <strong>Accepter</strong> pour valider.</li>
+                      <li>Ou appuyez sur <strong>Refuser</strong> pour rejeter.</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <details>
+                  <summary>Signification rapide des statuts</summary>
+                  <div class="hr"></div>
+                  <ul>
+                    <li><strong>pending</strong> : en attente de réponse du centre</li>
+                    <li><strong>approved</strong> : rendez-vous confirmé</li>
+                    <li><strong>rejected</strong> : rejeté (une raison peut apparaître)</li>
+                    <li><strong>rescheduled</strong> : nouvelle heure proposée (action du tuteur requise)</li>
+                  </ul>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s6">
+              <summary><span class="title">6) Centre : gestion du centre & archive</span></summary>
+              <div class="sec-body">
+                <p>
+                  <strong>Gestion du centre</strong> sert à partager des éléments du compte centre
+                  (comme <strong>Individus</strong> et <strong>Thérapies</strong>) avec d’autres comptes par e-mail
+                  (Tuteur / Formateur / etc.). Elle inclut aussi un bouton direct vers <strong>Archive</strong>.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Cibles de partage</span>
+                  <span class="badge"><i></i>Individus</span>
+                  <span class="badge"><i></i>Thérapies</span>
+                  <span class="badge ok"><i></i>Archive</span>
+                </p>
+
+                <div class="callout">
+                  <strong>Comment accéder à cet écran ?</strong>
+                  <p class="muted" style="margin:0">
+                    Depuis un compte <strong>Centre</strong> : ouvrez <strong>Profil</strong>, puis dans Outils du centre choisissez
+                    <strong>Gestion du centre</strong>. Vous pouvez aussi y accéder depuis les raccourcis d’accueil (si disponibles).
+                  </p>
+                </div>
+
+                <h3>1) Ajouter une cible de partage (e-mail)</h3>
+                <ol>
+                  <li>En haut, trouvez <strong>Partager avec des comptes</strong>.</li>
+                  <li>Saisissez l’<strong>e-mail</strong> cible.</li>
+                  <li>(Optionnel) Saisissez un <strong>nom</strong> pour mieux reconnaître.</li>
+                  <li>Sélectionnez le <strong>type d’utilisateur</strong> :
+                    <code>Tuteur / Formateur / Centre / Autre</code>
+                  </li>
+                  <li>Appuyez sur <strong>Enregistrer</strong> pour l’ajouter à la liste.</li>
+                </ol>
+
+                <details>
+                  <summary>Note importante sur la “sélection d’une cible”</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Quand vous appuyez sur une cible dans <strong>Cibles de partage</strong>, elle devient sélectionnée.
+                    L’application utilise la cible sélectionnée pour indiquer quels éléments sont <strong>déjà partagés</strong>.
+                    C’est plus précis quand <strong>une seule</strong> cible est sélectionnée.
+                  </p>
+                </details>
+
+                <h3>2) Recherche & filtres</h3>
+                <ol>
+                  <li>Utilisez <strong>Recherche</strong> pour taper un nom d’individu/thérapie ou un e-mail/nom.</li>
+                  <li>Choisissez où chercher :
+                    <ul>
+                      <li><strong>Individus</strong></li>
+                      <li><strong>Thérapies</strong></li>
+                      <li><strong>E-mails / Comptes</strong></li>
+                    </ul>
+                  </li>
+                  <li>Pour effacer, utilisez le bouton de suppression dans le champ.</li>
+                </ol>
+
+                <h3>3) Partager des individus/thérapies avec la cible sélectionnée</h3>
+                <ol>
+                  <li>Sélectionnez une cible dans <strong>Cibles de partage</strong>.</li>
+                  <li>Sélectionnez des individus via cases à cocher.</li>
+                  <li>Sélectionnez des thérapies via cases à cocher.</li>
+                  <li>Appuyez sur <strong>Partager la sélection</strong>.</li>
+                  <li>Après partage :
+                    <ul>
+                      <li>Vous pouvez voir une icône <strong>🔗</strong> sur les éléments partagés.</li>
+                      <li>Vous pouvez voir <strong>Déjà partagé</strong> quand une seule cible est sélectionnée.</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Deux conditions requises avant partager/départager</strong>
+                  <ul class="muted" style="margin:0; padding-left:18px">
+                    <li>Vous devez sélectionner une <strong>cible de partage</strong> d’abord.</li>
+                    <li>Vous devez sélectionner <strong>au moins un individu ou une thérapie</strong>.</li>
+                  </ul>
+                </div>
+
+                <h3>4) Départager (retirer le partage)</h3>
+                <ol>
+                  <li>Sélectionnez la même cible (e-mail).</li>
+                  <li>Sélectionnez les individus/thérapies à retirer.</li>
+                  <li>Appuyez sur <strong>Retirer le partage</strong>.</li>
+                </ol>
+
+                <h3>5) Lien vers Archive depuis Gestion du centre</h3>
+                <p class="muted">
+                  En bas de <strong>Gestion du centre</strong>, un bouton <strong>Archive</strong> ouvre l’écran d’archive.
+                </p>
+
+                <ol>
+                  <li>Appuyez sur <strong>Archive</strong> (icône archive).</li>
+                  <li>Vous arrivez sur <strong>Archive du centre</strong> (individus/éléments archivés).</li>
+                  <li>Appuyez sur un élément archivé pour voir les <strong>sessions archivées</strong>.</li>
+                  <li>Dans une session archivée, vous pouvez voir <strong>Restaurer</strong> pour la remettre dans la fiche d’origine.</li>
+                  <li>Vous pouvez supprimer un élément d’archive via le bouton (🗑️).</li>
+                </ol>
+
+                <details>
+                  <summary>Que signifie “Restaurer une session” ?</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Restaurer déplace la session archivée vers la fiche individu d’origine
+                    (selon les identifiants enregistrés), afin qu’elle réapparaisse dans la liste des sessions.
+                  </p>
+                </details>
+
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s6a">
+              <summary><span class="title">6-A) Centre : fiche publique (Publier/Masquer dans l’annuaire)</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Fiche publique</span> <span class="badge ok"><i></i>Publié</span></p>
+
+                <ol>
+                  <li>Ouvrez <strong>Page publique du centre</strong>.</li>
+                  <li>Renseignez les champs requis :
+                    <ul>
+                      <li><strong>Jours de travail</strong> : sélectionner les jours.</li>
+                      <li><strong>Horaires</strong> : ex. 09:00 - 17:00.</li>
+                      <li><strong>Adresse</strong> : ville/quartier/rue…</li>
+                      <li><strong>Description</strong> : résumé des services.</li>
+                      <li><strong>Téléphone</strong> : numéro de contact (format international conseillé).</li>
+                      <li><strong>Lien Google Maps</strong> : requis.</li>
+                      <li><strong>Site web</strong> : optionnel (http/https valide).</li>
+                    </ul>
+                  </li>
+                  <li>Remplissage automatique du lien Maps :
+                    <ul>
+                      <li>Appuyez sur <strong>Utiliser la position actuelle</strong>.</li>
+                      <li>Autorisez la localisation si demandé.</li>
+                      <li>Un lien Maps est généré via recherche par coordonnées.</li>
+                    </ul>
+                  </li>
+                  <li>Options d’enregistrement :
+                    <ul>
+                      <li><strong>Publier</strong> : afficher dans l’annuaire.</li>
+                      <li><strong>Enregistrer en brouillon</strong> : enregistrer sans publier (masqué).</li>
+                      <li><strong>Masquer</strong> : dépublier (retirer de l’annuaire).</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Note</strong>
+                  <p class="muted" style="margin:0">
+                    Le statut (Publié / Masqué) apparaît en haut de l’écran et vous pouvez modifier les infos même en étant publié.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s7">
+              <summary><span class="title">7) Centre : gestion des réservations (Approuver / Rejeter / Reporter)</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Gestion des réservations</span> <span class="badge warn"><i></i>Demandes</span></p>
+
+                <ol>
+                  <li>Ouvrez <strong>Gestion des réservations</strong>.</li>
+                  <li>Onglets :
+                    <ul>
+                      <li><strong>Demandes</strong> : nouvelles demandes ou reports en attente de réponse du tuteur.</li>
+                      <li><strong>Planning</strong> : réservations approuvées, triées par date/heure.</li>
+                    </ul>
+                  </li>
+
+                  <li>Dans <strong>Demandes</strong> :
+                    <ul>
+                      <li>Ouvrez une demande pour voir les détails (expéditeur/message/heure souhaitée/durée).</li>
+                      <li>Choisissez une action :
+                        <ul>
+                          <li><strong>Approuver</strong> : sélectionner date/heure finale + durée, puis confirmer.</li>
+                          <li><strong>Reporter</strong> : proposer une nouvelle heure (le tuteur doit accepter/refuser).</li>
+                          <li><strong>Rejeter</strong> : saisir une raison et confirmer.</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+
+                  <li>Dans <strong>Planning</strong> :
+                    <ul>
+                      <li>Les rendez-vous confirmés apparaissent avec heure et durée.</li>
+                      <li>Vous pouvez aussi <strong>Reporter</strong> depuis le planning (proposer une nouvelle heure).</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <details>
+                  <summary>Que se passe-t-il lors d’un “report” ?</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Le centre propose une nouvelle heure, la réservation passe en <code>rescheduled</code>,
+                    et le tuteur doit accepter ou refuser depuis l’onglet <strong>Action requise</strong>.
+                  </p>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s8">
+              <summary><span class="title">8) Centre : écran de performance</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Performance</span> <span class="badge"><i></i>Analytique</span></p>
+
+                <ol>
+                  <li>Ouvrez <strong>Performance du centre</strong>.</li>
+                  <li>Vous verrez des cartes de résumé telles que :
+                    <ul>
+                      <li>Score de performance (0–100).</li>
+                      <li>Nombre total d’individus.</li>
+                      <li>Nombre total de sessions (et sessions des 30/90 derniers jours).</li>
+                      <li>Sessions à venir dans les 7 prochains jours.</li>
+                      <li>Individus sans sessions, ou sans session à venir.</li>
+                    </ul>
+                  </li>
+                  <li>Changez le <strong>filtre de période</strong> (Tout / 30 derniers jours / 90 derniers jours).</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s9">
+              <summary><span class="title">9) Centre : archive</span></summary>
+              <div class="sec-body">
+                <p><span class="badge"><i></i>Archive</span> <span class="badge warn"><i></i>Individus archivés</span></p>
+                <p class="muted">
+                  Vous pouvez accéder à <strong>Archive</strong> directement depuis <strong>Gestion du centre</strong> via le bouton d’archive.
+                </p>
+
+                <ol>
+                  <li>Ouvrez <strong>Archive</strong>.</li>
+                  <li>Vous verrez une liste d’individus archivés (si existant).</li>
+                  <li>Chaque élément affiche :
+                    <ul>
+                      <li>Nom de l’individu (si enregistré).</li>
+                      <li>Source d’archivage (nom/e-mail si disponible).</li>
+                      <li>Date d’archivage.</li>
+                    </ul>
+                  </li>
+                  <li>Actions :
+                    <ul>
+                      <li>Appuyez sur un élément pour ouvrir les sessions archivées.</li>
+                      <li>Supprimer (🗑️) retire l’archive de la liste.</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <details>
+                  <summary>Restaurer une session depuis l’archive</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Le projet inclut une logique pour restaurer une session archivée vers l’individu d’origine
+                    (copie des données/réponses selon l’implémentation de stockage/chiffrement).
+                  </p>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s10">
+              <summary><span class="title">10) Admin : demandes des centres & vérification</span></summary>
+              <div class="sec-body">
+                <p>
+                  Le compte <strong>Admin</strong> dans <strong>Infinite Aura</strong> est responsable de
+                  l’examen des <strong>nouvelles inscriptions de centres</strong> et du contrôle de l’état d’un compte centre
+                  (approuver / rejeter / geler / demander un re-téléversement) afin de garantir la fiabilité des centres publiés.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Panneau admin</span>
+                  <span class="badge warn"><i></i>Vérification</span>
+                  <span class="badge ok"><i></i>Approuver / Geler</span>
+                  <span class="badge bad"><i></i>Rejeter</span>
+                </p>
+
+                <div class="callout">
+                  <strong>Comment accéder à cet écran ?</strong>
+                  <p class="muted" style="margin:0">
+                    Depuis un compte <strong>Admin</strong> : ouvrez le tableau de bord admin puis allez à <strong>Gestion des centres</strong>.
+                  </p>
+                </div>
+
+                <h3>1) États d’un centre dans le projet</h3>
+                <ul>
+                  <li><code>verification_status</code> :
+                    <ul>
+                      <li><strong>pending</strong> : nouveau centre en attente</li>
+                      <li><strong>approved</strong> : vérifié et autorisé à publier/recevoir des réservations</li>
+                      <li><strong>rejected</strong> : rejeté (re-téléversement possible)</li>
+                    </ul>
+                  </li>
+                  <li><code>account_status</code> :
+                    <ul>
+                      <li><strong>active</strong> : compte actif</li>
+                      <li><strong>frozen</strong> : accès restreint jusqu’au dégel</li>
+                    </ul>
+                  </li>
+                </ul>
+
+                <h3>2) Examiner un nouveau centre</h3>
+                <ol>
+                  <li>Ouvrez le filtre/onglet <strong>En attente</strong>.</li>
+                  <li>Appuyez sur une carte centre pour ouvrir les détails.</li>
+                  <li>Vérifiez :
+                    <ul>
+                      <li>Nom du centre, e-mail, pays</li>
+                      <li>Documents de vérification téléversés</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <div class="callout">
+                  <strong>Actions principales</strong>
+                  <ul class="muted" style="margin:0; padding-left:18px">
+                    <li><strong>Approuver</strong> : définir la vérification à <strong>approved</strong>.</li>
+                    <li><strong>Rejeter</strong> : définir à <strong>rejected</strong> + raison optionnelle.</li>
+                    <li><strong>Demander un re-téléversement</strong> : demander de nouveaux documents.</li>
+                  </ul>
+                </div>
+
+                <h3>3) Geler / Dégeler un centre</h3>
+                <ol>
+                  <li>Depuis la carte/détails, appuyez sur <strong>Geler</strong>.</li>
+                  <li><code>account_status</code> devient <strong>frozen</strong>.</li>
+                  <li>Pour rétablir, appuyez sur <strong>Dégeler</strong> afin de revenir à <strong>active</strong>.</li>
+                </ol>
+
+                <details>
+                  <summary>Quand geler au lieu de rejeter ?</summary>
+                  <div class="hr"></div>
+                  <ul>
+                    <li class="muted"><strong>Rejeter</strong> : généralement lors de la première vérification si documents invalides/manquants.</li>
+                    <li class="muted"><strong>Geler</strong> : restriction temporaire après qu’un compte a été actif.</li>
+                  </ul>
+                </details>
+
+                <h3>4) Impact des décisions sur les utilisateurs</h3>
+                <ul>
+                  <li class="muted">Un centre <strong>approved</strong> peut publier sa fiche et recevoir des réservations.</li>
+                  <li class="muted">Un centre <strong>rejected</strong> peut voir un écran de rejet et des instructions de re-téléversement (si activé).</li>
+                  <li class="muted">Un centre <strong>frozen</strong> peut être redirigé vers un écran “compte gelé” et bloqué jusqu’au dégel.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s11">
+              <summary><span class="title">11) Sous-admin : gestion des centres par pays</span></summary>
+              <div class="sec-body">
+                <p>
+                  Le rôle <strong>Sous-admin</strong> a un objectif similaire à Admin (vérifier les centres et agir),
+                  mais avec des permissions <strong>limitées à un pays</strong>. Le sous-admin ne voit et ne gère
+                  que les centres de son pays assigné.
+                </p>
+
+                <p>
+                  <span class="badge"><i></i>Sous-admin</span>
+                  <span class="badge"><i></i>Limité par pays</span>
+                  <span class="badge ok"><i></i>Approuver / Geler</span>
+                  <span class="badge warn"><i></i>Accès limité</span>
+                </p>
+
+                <div class="callout">
+                  <strong>Principe des permissions</strong>
+                  <p class="muted" style="margin:0">
+                    Le pays du sous-admin est enregistré dans son compte.
+                    En fonction de ce pays, seuls les centres du même pays sont visibles et gérables.
+                  </p>
+                </div>
+
+                <h3>1) Que peut faire un sous-admin ?</h3>
+                <ul>
+                  <li>Voir les centres de son pays (En attente / Approuvés / Rejetés / Gelés via filtres).</li>
+                  <li>Ouvrir les détails et vérifier les documents.</li>
+                  <li>Actions possibles :
+                    <ul>
+                      <li><strong>Approuver</strong></li>
+                      <li><strong>Rejeter avec raison</strong></li>
+                      <li><strong>Geler / Dégeler</strong></li>
+                      <li><strong>Demander un re-téléversement</strong></li>
+                    </ul>
+                  </li>
+                </ul>
+
+                <h3>2) Ce qu’un sous-admin ne peut PAS faire</h3>
+                <ul>
+                  <li class="muted">Gérer des centres hors de son pays.</li>
+                  <li class="muted">Attribuer des rôles admin ou modifier d’autres permissions sous-admin (réservé à l’admin).</li>
+                </ul>
+
+                <h3>3) Étapes de vérification (workflow sous-admin)</h3>
+                <ol>
+                  <li>Ouvrez la gestion des centres depuis le compte <strong>Sous-admin</strong>.</li>
+                  <li>Filtre <strong>En attente</strong> pour voir les nouvelles demandes dans votre pays.</li>
+                  <li>Ouvrez un centre et vérifiez les documents.</li>
+                  <li>Choisissez une action :
+                    <ul>
+                      <li><strong>Approuver</strong> si les documents sont valides.</li>
+                      <li><strong>Rejeter</strong> avec une raison si quelque chose manque/est invalide.</li>
+                      <li><strong>Demander un re-téléversement</strong> si de nouveaux fichiers suffisent.</li>
+                    </ul>
+                  </li>
+                  <li>Si nécessaire, utilisez <strong>Geler</strong> pour une restriction temporaire.</li>
+                </ol>
+
+                <details>
+                  <summary>Comment les décisions du sous-admin apparaissent au centre ?</summary>
+                  <div class="hr"></div>
+                  <ul>
+                    <li class="muted">Les mises à jour de <code>verification_status</code> et/ou <code>account_status</code> s’appliquent après synchronisation.</li>
+                    <li class="muted">En cas de demande de re-téléversement, le centre voit des instructions et peut soumettre de nouveaux documents.</li>
+                  </ul>
+                </details>
+
+                <div class="callout">
+                  <strong>Conseil pro</strong>
+                  <p class="muted" style="margin:0">
+                    Donnez des raisons claires (ex. « Licence illisible » / « Document manquant ») pour accélérer la correction et réduire les échanges support.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s12">
+              <summary><span class="title">12) Notifications</span></summary>
+              <div class="sec-body">
+                <p>
+                  L’application utilise des notifications (Firebase + notifications locales) pour :
+                  <strong>mises à jour de réservation</strong> et, selon les fonctionnalités activées, rappels de sessions.
+                </p>
+
+                <ol>
+                  <li>Lors de la première utilisation, l’autorisation de notification peut être demandée.</li>
+                  <li>Si vous avez désactivé les notifications dans le système :
+                    <ul>
+                      <li>Ouvrez Paramètres &gt; Applications &gt; Infinite Aura &gt; Notifications, puis réactivez.</li>
+                    </ul>
+                  </li>
+                </ol>
+
+                <details>
+                  <summary>Ouvrir directement les paramètres de notification</summary>
+                  <div class="hr"></div>
+                  <p class="muted">
+                    Le projet inclut une logique pour ouvrir l’écran système de notifications directement depuis l’application (surtout sur Android).
+                  </p>
+                </details>
+              </div>
+            </details>
+
+            <details class="policy-sec" id="s13">
+              <summary><span class="title">13) Corrections rapides & support</span></summary>
+              <div class="sec-body">
+                <h3>Problèmes courants</h3>
+                <ul>
+                  <li><strong>OTP non reçu :</strong> vérifier Spam, utiliser le dernier code, confirmer l’e-mail.</li>
+                  <li><strong>Réservation non visible côté tuteur :</strong> actualiser, vérifier la connexion et laisser le temps à la synchronisation.</li>
+                  <li><strong>Lien Maps invalide :</strong> utiliser « Utiliser la position actuelle » ou coller un lien Google Maps http/https valide.</li>
+                  <li><strong>Pas de notifications :</strong> activer l’autorisation dans les paramètres système, puis rouvrir l’app.</li>
+                </ul>
+
+                <div class="callout">
+                  <strong>Contact</strong>
+                  <p class="muted" style="margin:0">
+                    E-mail support/privacité : <strong>app.asd.cure@gmail.com</strong><br/>
+                    (Utilisez un sujet clair : Support / Réservation / Compte / Vérification)
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <!-- ===================== END MANUAL SECTIONS ===================== -->
+
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <div class="footer">
+      <strong>Remarque :</strong>
+      <p class="muted" style="margin-top:8px">
+        Ce manuel a été rédigé pour correspondre aux flux réellement implémentés dans le projet
+        (Inscription/Connexion avec OTP, Annuaire des centres + réservation, Gestion des réservations côté centre,
+        Publication/Masquage de la fiche publique, Performance et Archive).
+      </p>
+      <p class="muted" style="margin:0">
+        © <span id="year"></span> <strong>Infinite Aura</strong>. Tous droits réservés.
+      </p>
+    </div>
+  </div>
+
+<script>
+  // Dynamic year
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Sections only
+  const policyDetails = Array.from(document.querySelectorAll("details.policy-sec"));
+
+  function toggleAll(open){
+    policyDetails.forEach(d => d.open = !!open);
+  }
+
+  // Accordion: opening one closes the others
+  let allowMultipleOpen = false;
+  policyDetails.forEach(d => {
+    d.addEventListener("toggle", () => {
+      if (!d.open) return;
+      if (allowMultipleOpen) return;
+      policyDetails.forEach(other => {
+        if (other !== d) other.open = false;
+      });
+    });
+  });
+
+  const _toggleAll = toggleAll;
+  toggleAll = function(open){
+    allowMultipleOpen = true;
+    _toggleAll(open);
+    setTimeout(() => { allowMultipleOpen = false; }, 0);
+  };
+
+  // Highlight active TOC link
+  const tocLinksDesktop = Array.from(document.querySelectorAll("#toc a"));
+  const tocLinksMobile = Array.from(document.querySelectorAll("#tocMobile a"));
+  const allLinks = [...tocLinksDesktop, ...tocLinksMobile];
+  const linkMap = new Map(allLinks.map(a => [a.getAttribute("href"), a]));
+
+  function setActive(id){
+    allLinks.forEach(a => a.classList.remove("active"));
+    const a = linkMap.get("#" + id);
+    if(a) a.classList.add("active");
+    tocLinksDesktop.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
+    tocLinksMobile.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
+  }
+
+  // If a TOC link is clicked: open the section before scrolling
+  allLinks.forEach(a => {
+    a.addEventListener("click", () => {
+      const href = a.getAttribute("href");
+      if(!href || !href.startsWith("#")) return;
+      const id = href.slice(1);
+      const target = document.getElementById(id);
+      if(target && target.matches("details.policy-sec")){
+        target.open = true;
+      }
+    });
+  });
+
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      setActive(e.target.id);
+    });
+  }, { rootMargin: "-45% 0px -50% 0px", threshold: 0.01 });
+
+  policyDetails.forEach(d => observer.observe(d));
+
+  // Close mobile TOC after click
+  document.querySelectorAll("#tocMobile a").forEach(a=>{
+    a.addEventListener("click", ()=>{
+      const details = document.querySelector("details.tocMobile");
+      if(details) details.open = false;
+    });
+  });
+</script>
+
+</body>
+</html>
