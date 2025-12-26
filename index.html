@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="fr" dir="ltr">
+<html lang="hi" dir="ltr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
-  <title>Manuel d’utilisation — Infinite Aura</title>
+  <title>उपयोगकर्ता मार्गदर्शिका — Infinite Aura</title>
 
   <!-- App / Site Icon (Infinite Aura) -->
   <link rel="apple-touch-icon" sizes="180x180" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/apple-touch-icon.png">
@@ -443,61 +443,60 @@
 </head>
 
 <body>
-  <a class="skip" href="#content">Aller au contenu</a>
+  <a class="skip" href="#content">मुख्य सामग्री पर जाएँ</a>
 
   <div class="wrap">
     <header class="hero">
       <div class="brand">
         <div>
-          <h1>Manuel d’utilisation — Infinite Aura</h1>
+          <h1>उपयोगकर्ता मार्गदर्शिका — Infinite Aura</h1>
           <div class="meta">
-            <span class="pill">Dernière mise à jour : <strong id="lastUpdated">26 décembre 2025</strong></span>
-            <span class="pill">Version du manuel : <strong>v1</strong></span>
+            <span class="pill">अंतिम अपडेट: <strong id="lastUpdated">26 दिसंबर, 2025</strong></span>
+            <span class="pill">मैनुअल संस्करण: <strong>v1</strong></span>
           </div>
         </div>
 
         <div class="btnRow">
-          <button type="button" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
-          <button type="button" onclick="toggleAll(true)">Tout ouvrir</button>
-          <button type="button" onclick="toggleAll(false)">Tout fermer</button>
+          <button type="button" onclick="window.print()">प्रिंट / PDF सेव करें</button>
+          <button type="button" onclick="toggleAll(true)">सभी सेक्शन खोलें</button>
+          <button type="button" onclick="toggleAll(false)">सभी सेक्शन बंद करें</button>
         </div>
       </div>
 
       <p class="muted" style="margin-top:12px">
-        Ce manuel explique <strong>étape par étape</strong> comment utiliser les écrans et fonctionnalités principales
-        de <strong>Infinite Aura</strong> tels qu’implémentés dans le projet
-        (Inscription + vérification Email OTP, Annuaire des centres + réservation, Gestion des réservations côté centre,
-        Publication/Masquage de la fiche publique, Performance et Archive).
+        यह मैनुअल <strong>चरण-दर-चरण</strong> बताता है कि प्रोजेक्ट में लागू <strong>Infinite Aura</strong> की मुख्य स्क्रीन और फीचर्स कैसे उपयोग करें
+        (रजिस्ट्रेशन + ईमेल OTP सत्यापन, Centers Directory + Booking,
+        Center Booking Management, Public Center Listing (Publish/Hide), Performance, और Archive)।
       </p>
     </header>
 
     <!-- Mobile TOC -->
     <details class="card tocMobile">
       <summary class="card-h" style="user-select:none">
-        <h2 style="margin:0; font-size:16px">Sommaire rapide</h2>
-        <span class="small">Appuyez pour ouvrir</span>
+        <h2 style="margin:0; font-size:16px">त्वरित विषय-सूची</h2>
+        <span class="small">खोलने के लिए टैप करें</span>
       </summary>
       <div class="card-b toc" id="tocMobile">
-        <a href="#s1">1) Vue d’ensemble & rôles</a>
-        <a href="#s2">2) Exigences & autorisations</a>
-        <a href="#s3">3) Créer un compte</a>
-        <a href="#s3a">3-A) Vérification Email OTP</a>
-        <a href="#s3b">3-B) Documents de vérification (Centre)</a>
-        <a href="#s4">4) Connexion & réinitialisation du mot de passe</a>
-        <a href="#s5">5) Individus : ajouter & gérer</a>
-        <a href="#s5a">5-A) Créer une nouvelle session</a>
-        <a href="#s5b">5-B) Résultats de session</a>
-        <a href="#s5c">5-C) Tuteur : annuaire des centres & demande de réservation</a>
-        <a href="#s5d">5-D) Tuteur : suivre les réservations & répondre à un report</a>
-        <a href="#s6">6) Centre : gestion du centre & archive</a>
-        <a href="#s6a">6-A) Centre : fiche publique (Publier/Masquer)</a>
-        <a href="#s7">7) Centre : gestion des réservations (Approuver/Rejeter/Reporter)</a>
-        <a href="#s8">8) Centre : écran de performance</a>
-        <a href="#s9">9) Centre : archive</a>
-        <a href="#s10">10) Admin : demandes des centres & vérification</a>
-        <a href="#s11">11) Sous-admin : gestion par pays</a>
+        <a href="#s1">1) परिचय और भूमिकाएँ</a>
+        <a href="#s2">2) आवश्यकताएँ और अनुमतियाँ</a>
+        <a href="#s3">3) अकाउंट बनाना</a>
+        <a href="#s3a">3-A) ईमेल OTP सत्यापन</a>
+        <a href="#s3b">3-B) केंद्र सत्यापन दस्तावेज़</a>
+        <a href="#s4">4) लॉगिन और पासवर्ड रीसेट</a>
+        <a href="#s5">5) Individuals: जोड़ें और प्रबंधन</a>
+        <a href="#s5a">5-A) नई सेशन बनाना</a>
+        <a href="#s5b">5-B) सेशन परिणाम</a>
+        <a href="#s5c">5-C) Guardian: Centers Directory और Booking Request</a>
+        <a href="#s5d">5-D) Guardian: बुकिंग ट्रैक और Reschedule पर प्रतिक्रिया</a>
+        <a href="#s6">6) Center: Center Management और Archive</a>
+        <a href="#s6a">6-A) Center: Public Listing (Publish/Hide)</a>
+        <a href="#s7">7) Center: Booking Management (Approve/Reject/Reschedule)</a>
+        <a href="#s8">8) Center: Performance स्क्रीन</a>
+        <a href="#s9">9) Center: Archive</a>
+        <a href="#s10">10) Admin: Center Requests और Verification</a>
+        <a href="#s11">11) Sub-admin: देश-आधारित Center Management</a>
         <a href="#s12">12) Notifications</a>
-        <a href="#s13">13) Corrections rapides & support</a>
+        <a href="#s13">13) Quick Fixes और Support</a>
       </div>
     </details>
 
@@ -505,37 +504,37 @@
       <!-- Desktop TOC -->
       <aside class="card tocDesktop">
         <div class="card-h">
-          <h2>Sommaire rapide</h2>
-          <span class="small">Cliquer pour aller</span>
+          <h2>त्वरित विषय-सूची</h2>
+          <span class="small">जंप करने के लिए क्लिक करें</span>
         </div>
         <div class="card-b toc tocWrap" id="toc">
-          <a href="#s1">1) Vue d’ensemble & rôles</a>
-          <a href="#s2">2) Exigences & autorisations</a>
-          <a href="#s3">3) Créer un compte</a>
-          <a href="#s3a">3-A) Vérification Email OTP</a>
-          <a href="#s3b">3-B) Documents de vérification (Centre)</a>
-          <a href="#s4">4) Connexion & réinitialisation du mot de passe</a>
-          <a href="#s5">5) Individus : ajouter & gérer</a>
-          <a href="#s5a">5-A) Créer une nouvelle session</a>
-          <a href="#s5b">5-B) Résultats de session</a>
-          <a href="#s5c">5-C) Tuteur : annuaire des centres & demande de réservation</a>
-          <a href="#s5d">5-D) Tuteur : suivre les réservations & répondre à un report</a>
-          <a href="#s6">6) Centre : gestion du centre & archive</a>
-          <a href="#s6a">6-A) Centre : fiche publique (Publier/Masquer)</a>
-          <a href="#s7">7) Centre : gestion des réservations (Approuver/Rejeter/Reporter)</a>
-          <a href="#s8">8) Centre : écran de performance</a>
-          <a href="#s9">9) Centre : archive</a>
-          <a href="#s10">10) Admin : demandes des centres & vérification</a>
-          <a href="#s11">11) Sous-admin : gestion par pays</a>
+          <a href="#s1">1) परिचय और भूमिकाएँ</a>
+          <a href="#s2">2) आवश्यकताएँ और अनुमतियाँ</a>
+          <a href="#s3">3) अकाउंट बनाना</a>
+          <a href="#s3a">3-A) ईमेल OTP सत्यापन</a>
+          <a href="#s3b">3-B) केंद्र सत्यापन दस्तावेज़</a>
+          <a href="#s4">4) लॉगिन और पासवर्ड रीसेट</a>
+          <a href="#s5">5) Individuals: जोड़ें और प्रबंधन</a>
+          <a href="#s5a">5-A) नई सेशन बनाना</a>
+          <a href="#s5b">5-B) सेशन परिणाम</a>
+          <a href="#s5c">5-C) Guardian: Centers Directory और Booking Request</a>
+          <a href="#s5d">5-D) Guardian: बुकिंग ट्रैक और Reschedule पर प्रतिक्रिया</a>
+          <a href="#s6">6) Center: Center Management और Archive</a>
+          <a href="#s6a">6-A) Center: Public Listing (Publish/Hide)</a>
+          <a href="#s7">7) Center: Booking Management (Approve/Reject/Reschedule)</a>
+          <a href="#s8">8) Center: Performance स्क्रीन</a>
+          <a href="#s9">9) Center: Archive</a>
+          <a href="#s10">10) Admin: Center Requests और Verification</a>
+          <a href="#s11">11) Sub-admin: देश-आधारित Center Management</a>
           <a href="#s12">12) Notifications</a>
-          <a href="#s13">13) Corrections rapides & support</a>
+          <a href="#s13">13) Quick Fixes और Support</a>
         </div>
       </aside>
 
       <!-- CONTENT -->
       <main class="card" id="content">
         <div class="card-h">
-          <h2>Texte du manuel</h2>
+          <h2>मैनुअल टेक्स्ट</h2>
         </div>
 
         <article>
@@ -544,901 +543,899 @@
             <!-- ===================== MANUAL SECTIONS (Accordion) ===================== -->
 
             <details class="policy-sec" id="s1">
-              <summary><span class="title">1) Vue d’ensemble & rôles</span></summary>
+              <summary><span class="title">1) परिचय और भूमिकाएँ</span></summary>
               <div class="sec-body">
                 <p>
-                  <strong>Infinite Aura</strong> prend en charge la gestion des comptes et la collaboration entre différentes parties
-                  (Tuteur / Centre / Formateur / Administration). Certaines fonctionnalités s’affichent selon le <strong>rôle du compte</strong>.
+                  <strong>Infinite Aura</strong> में अकाउंट प्रबंधन और अलग-अलग पक्षों के बीच सहयोग का सपोर्ट है
+                  (Guardian / Center / Trainer / Administration)। कुछ फीचर्स <strong>अकाउंट रोल</strong> के आधार पर दिखते हैं।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Tuteur</span>
-                  <span class="badge"><i></i>Centre</span>
-                  <span class="badge"><i></i>Formateur</span>
-                  <span class="badge"><i></i>Admin / Sous-admin</span>
+                  <span class="badge"><i></i>Guardian</span>
+                  <span class="badge"><i></i>Center</span>
+                  <span class="badge"><i></i>Trainer</span>
+                  <span class="badge"><i></i>Admin / Sub-admin</span>
                 </p>
 
                 <div class="callout">
-                  <strong>Important</strong>
+                  <strong>महत्वपूर्ण</strong>
                   <p class="muted" style="margin:0">
-                    Les comptes <strong>Centre</strong> utilisent un workflow interne de vérification :
-                    <code>verification status peut être : en attente / approuvé / rejeté</code>.
-                    En cas de rejet, le système peut autoriser le re-téléversement des documents selon les réglages admin.
+                    <strong>Center</strong> अकाउंट्स में आंतरिक सत्यापन वर्कफ़्लो होता है:
+                    <code>verification status: pending review / approved / rejected</code>।
+                    अगर rejected हो, तो admin सेटिंग्स के अनुसार दस्तावेज़ दोबारा अपलोड करने की अनुमति मिल सकती है।
                   </p>
                 </div>
               </div>
             </details>
 
             <details class="policy-sec" id="s2">
-              <summary><span class="title">2) Exigences & autorisations</span></summary>
+              <summary><span class="title">2) आवश्यकताएँ और अनुमतियाँ</span></summary>
               <div class="sec-body">
                 <ol>
-                  <li>Installez l’application sur Android.</li>
-                  <li>Sélectionnez la langue (Arabe / Anglais / Espagnol / Français / Hindi / Chinois).</li>
-                  <li>Des autorisations peuvent apparaître selon l’usage :
+                  <li>Android पर ऐप इंस्टॉल करें।</li>
+                  <li>ऐप भाषा चुनें (Arabic / English / Spanish / French / Hindi / Chinese)।</li>
+                  <li>आप जो उपयोग करेंगे, उसके आधार पर अनुमतियाँ माँगी जा सकती हैं:
                     <ul>
-                      <li><strong>Notifications</strong> : pour recevoir les mises à jour de réservation.</li>
-                      <li><strong>Localisation</strong> (Centres) : pour remplir automatiquement un lien Google Maps lors de la création de la fiche publique.</li>
+                      <li><strong>Notifications</strong>: बुकिंग अपडेट प्राप्त करने के लिए।</li>
+                      <li><strong>Location</strong> (Centers): पब्लिक लिस्टिंग बनाते समय Google Maps लिंक auto-fill करने के लिए।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <details>
-                  <summary>Quand ai-je besoin de la localisation ?</summary>
+                  <summary>Location permission कब चाहिए?</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Uniquement si vous appuyez sur <strong>Utiliser la position actuelle</strong> dans la page publique du centre
-                    pour générer automatiquement un lien Google Maps. Vous pouvez aussi coller un lien Maps manuellement sans autoriser la localisation.
+                    केवल तब, जब आप पब्लिक सेंटर पेज में <strong>Use current location</strong> दबाते हैं ताकि
+                    Google Maps लिंक स्वतः बन सके। आप permission दिए बिना भी मैन्युअली Maps लिंक पेस्ट कर सकते हैं।
                   </p>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s3">
-              <summary><span class="title">3) Créer un compte</span></summary>
+              <summary><span class="title">3) अकाउंट बनाना</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Depuis l’écran d’inscription</span></p>
+                <p><span class="badge"><i></i>Register स्क्रीन से</span></p>
                 <ol>
-                  <li>Ouvrez <strong>Créer un compte</strong>.</li>
-                  <li>Renseignez les informations de base :
+                  <li><strong>Create Account</strong> खोलें।</li>
+                  <li>बेसिक जानकारी भरें:
                     <ul>
-                      <li>Nom (nom du tuteur ou nom du centre selon le type de compte).</li>
-                      <li>Adresse e-mail.</li>
-                      <li>Mot de passe.</li>
-                      <li>Sélectionnez <strong>Pays / Indicatif</strong> (important pour les centres).</li>
+                      <li>नाम (अकाउंट टाइप के अनुसार guardian name या center name)।</li>
+                      <li>ईमेल एड्रेस।</li>
+                      <li>पासवर्ड।</li>
+                      <li><strong>Country / Country code</strong> चुनें (centers के लिए महत्वपूर्ण)।</li>
                     </ul>
                   </li>
-                  <li>Sélectionnez le type de compte :
+                  <li>अकाउंट टाइप चुनें:
                     <ul>
-                      <li><strong>Tuteur</strong>.</li>
-                      <li><strong>Centre</strong> — nécessite des documents de vérification (voir section 3-B).</li>
+                      <li><strong>Guardian</strong>।</li>
+                      <li><strong>Center</strong> — सत्यापन दस्तावेज़ आवश्यक (सेक्शन 3-B देखें)।</li>
                     </ul>
                   </li>
-                  <li>Effectuez d’abord la <strong>vérification Email OTP</strong> (voir section 3-A).</li>
-                  <li>Après validation OTP, appuyez sur <strong>S’inscrire</strong> pour terminer la création du compte.</li>
+                  <li>पहले <strong>Email OTP verification</strong> पूरा करें (सेक्शन 3-A देखें)।</li>
+                  <li>OTP सफल होने के बाद <strong>Register</strong> दबाकर अकाउंट बनाना पूरा करें।</li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Note</strong>
+                  <strong>नोट</strong>
                   <p class="muted" style="margin:0">
-                    L’application empêche de finaliser l’inscription tant que la vérification OTP n’est pas effectuée
-                    (le bouton S’inscrire reste désactivé jusqu’au succès OTP).
+                    OTP verification किए बिना registration पूरा नहीं होता
+                    (OTP सफल होने तक Register बटन disabled रहता है)।
                   </p>
                 </div>
               </div>
             </details>
 
             <details class="policy-sec" id="s3a">
-              <summary><span class="title">3-A) Vérification Email OTP (utilisée pour Inscription & Connexion)</span></summary>
+              <summary><span class="title">3-A) ईमेल OTP सत्यापन (Register और Login में उपयोग)</span></summary>
               <div class="sec-body">
                 <p>
-                  Le système utilise un code OTP à 6 chiffres envoyé par e-mail.
-                  Le même principe OTP est également utilisé avant la connexion (sécurité supplémentaire).
+                  सिस्टम आपके ईमेल पर भेजा गया 6-अंकों का OTP उपयोग करता है।
+                  यही OTP कॉन्सेप्ट लॉगिन से पहले भी इस्तेमाल होता है (अतिरिक्त सुरक्षा)।
                 </p>
 
                 <ol>
-                  <li>Saisissez correctement votre e-mail.</li>
-                  <li>Appuyez sur <strong>Envoyer OTP</strong>.</li>
-                  <li>Vérifiez votre boîte mail (Réception / Spam) pour le code à 6 chiffres.</li>
-                  <li>Une fenêtre OTP s’affiche (ex. <strong>Vérification e-mail</strong>) :
+                  <li>ईमेल सही-सही दर्ज करें।</li>
+                  <li><strong>Send OTP</strong> दबाएँ।</li>
+                  <li>ईमेल में 6-अंकों का कोड देखें (Inbox / Spam)।</li>
+                  <li>OTP डायलॉग खुलेगा (जैसे <strong>Email Verification</strong>):
                     <ul>
-                      <li>Saisissez le code à 6 chiffres.</li>
-                      <li>Appuyez sur <strong>Vérifier</strong>.</li>
-                      <li>Si le code est incorrect/expiré : message possible « Code invalide ou expiré ».</li>
+                      <li>6-अंकों का कोड दर्ज करें।</li>
+                      <li><strong>Verify</strong> दबाएँ।</li>
+                      <li>गलत/expired होने पर “Invalid or expired code” जैसा संदेश दिख सकता है।</li>
                     </ul>
                   </li>
-                  <li>En cas de succès : la fenêtre se ferme et la vérification est validée.</li>
+                  <li>सफल होने पर: डायलॉग बंद हो जाता है और verification complete माना जाता है।</li>
                 </ol>
 
                 <details>
-                  <summary>Problèmes OTP courants</summary>
+                  <summary>OTP की आम समस्याएँ</summary>
                   <div class="hr"></div>
                   <ul>
-                    <li>Code non reçu : attendez une minute, vérifiez Spam et confirmez l’e-mail.</li>
-                    <li>Code ne fonctionne pas : renvoyez et utilisez uniquement le <strong>dernier</strong> code.</li>
-                    <li>Ne fermez pas la fenêtre OTP avant validation, sinon le processus est annulé.</li>
+                    <li>कोड नहीं आया: 1 मिनट रुकें, Spam देखें, और ईमेल सही है या नहीं जाँचें।</li>
+                    <li>कोड काम नहीं कर रहा: OTP दोबारा भेजें और केवल <strong>latest</strong> कोड इस्तेमाल करें।</li>
+                    <li>Verify किए बिना OTP डायलॉग बंद न करें, वरना प्रक्रिया cancel हो सकती है।</li>
                   </ul>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s3b">
-              <summary><span class="title">3-B) Documents de vérification (Centres uniquement)</span></summary>
+              <summary><span class="title">3-B) Center सत्यापन दस्तावेज़ (केवल Centers)</span></summary>
               <div class="sec-body">
                 <p>
-                  Lorsque vous choisissez le type de compte <strong>Centre</strong>, l’application vous demande de téléverser des documents
-                  prouvant la légitimité du centre. Admin/Sous-admin examine ces documents pour approuver ou rejeter.
+                  जब आप <strong>Center</strong> अकाउंट टाइप चुनते हैं, ऐप आपसे दस्तावेज़ अपलोड करने को कहता है
+                  जो केंद्र की वैधता साबित करें। Admin/Sub-admin इन दस्तावेज़ों को review करके approve या reject करते हैं।
                 </p>
 
                 <ol>
-                  <li>Sur l’écran d’inscription, après avoir sélectionné <strong>Centre</strong>, vous verrez <strong>Documents de vérification du centre</strong>.</li>
-                  <li>Appuyez sur téléverser et sélectionnez des fichiers depuis votre appareil.</li>
-                  <li>Contraintes implémentées dans l’application :
+                  <li>Register स्क्रीन पर <strong>Center</strong> चुनने के बाद <strong>Center Verification Documents</strong> दिखाई देंगे।</li>
+                  <li>Upload दबाएँ और अपने डिवाइस से फाइलें चुनें।</li>
+                  <li>ऐप में लागू सीमाएँ:
                     <ul>
-                      <li>Types acceptés : généralement PDF / images (selon le sélecteur de fichiers).</li>
-                      <li>Taille maximale : <strong>50 Mo</strong> par fichier.</li>
+                      <li>Accepted types आम तौर पर: PDF / images (file picker पर निर्भर)।</li>
+                      <li>Maximum size: <strong>50 MB</strong> प्रति फाइल।</li>
                     </ul>
                   </li>
-                  <li>Après sélection : une liste des fichiers choisis/téléversés s’affiche.</li>
-                  <li>Terminez l’inscription après succès OTP.</li>
+                  <li>चुनने के बाद: चयनित/अपलोड की गई फाइलों की सूची दिखेगी।</li>
+                  <li>OTP सफल होने के बाद registration पूरा करें।</li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Avertissement</strong>
+                  <strong>चेतावनी</strong>
                   <p class="muted" style="margin:0">
-                    Si le téléversement des documents échoue durant l’inscription, le système peut annuler/supprimer le nouveau compte
-                    pour éviter de créer un centre sans documents.
+                    यदि registration के दौरान center document upload fail हो जाए, तो सिस्टम नए अकाउंट को cancel/delete कर सकता है
+                    ताकि बिना दस्तावेज़ वाला center अकाउंट न बने।
                   </p>
                 </div>
               </div>
             </details>
 
             <details class="policy-sec" id="s4">
-              <summary><span class="title">4) Connexion & réinitialisation du mot de passe</span></summary>
+              <summary><span class="title">4) लॉगिन और पासवर्ड रीसेट</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Connexion</span> <span class="badge warn"><i></i>OTP avant connexion</span></p>
+                <p><span class="badge"><i></i>Login</span> <span class="badge warn"><i></i>Login से पहले OTP</span></p>
 
                 <ol>
-                  <li>Ouvrez <strong>Connexion</strong>.</li>
-                  <li>Saisissez e-mail et mot de passe.</li>
-                  <li>Avant la connexion, l’<strong>OTP e-mail</strong> démarre :
+                  <li><strong>Login</strong> खोलें।</li>
+                  <li>ईमेल और पासवर्ड दर्ज करें।</li>
+                  <li>Sign in से पहले <strong>Email OTP</strong> शुरू होता है:
                     <ul>
-                      <li>Un code est envoyé à votre e-mail.</li>
-                      <li>Saisissez le code dans la fenêtre et validez.</li>
+                      <li>आपके ईमेल पर कोड भेजा जाता है।</li>
+                      <li>डायलॉग में कोड डालकर verify करें।</li>
                     </ul>
                   </li>
-                  <li>Après succès OTP, l’application vous connecte via e-mail/mot de passe.</li>
+                  <li>OTP सफल होने के बाद ऐप email/password से sign in करता है।</li>
                 </ol>
 
                 <details>
-                  <summary>Mot de passe oublié ?</summary>
+                  <summary>पासवर्ड भूल गए?</summary>
                   <div class="hr"></div>
                   <ol>
-                    <li>Sur l’écran de connexion, choisissez <strong>Mot de passe oublié</strong>.</li>
-                    <li>Saisissez votre e-mail.</li>
-                    <li>Vous recevrez un e-mail de réinitialisation.</li>
+                    <li>Login स्क्रीन पर <strong>Forgot password</strong> चुनें।</li>
+                    <li>अपना ईमेल दर्ज करें।</li>
+                    <li>आपको reset email मिलेगा।</li>
                   </ol>
-                  <p class="muted">(La réinitialisation est gérée via Firebase Auth.)</p>
+                  <p class="muted">(Password reset Firebase Auth के जरिए होता है।)</p>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s5">
-              <summary><span class="title">5) Individus : ajouter & gérer</span></summary>
+              <summary><span class="title">5) Individuals: जोड़ें और प्रबंधन</span></summary>
               <div class="sec-body">
                 <p>
-                  L’écran <strong>Individus</strong> est le point de départ pour gérer les individus dans le projet.
-                  Depuis cet écran, vous pouvez <strong>ajouter un individu</strong>, ouvrir son profil, voir ses sessions, et
-                  (pour les comptes Centre) <strong>planifier une prochaine session</strong>.
+                  <strong>Individuals</strong> स्क्रीन प्रोजेक्ट में individuals को manage करने का मुख्य स्थान है।
+                  यहाँ से आप <strong>individual जोड़</strong> सकते हैं, उनकी प्रोफाइल खोल सकते हैं, सेशन्स देख सकते हैं, और
+                  (Center accounts के लिए) <strong>अगला सेशन शेड्यूल</strong> भी कर सकते हैं।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Liste des individus</span>
-                  <span class="badge ok"><i></i>Ajouter un individu</span>
-                  <span class="badge warn"><i></i>Session à venir</span>
+                  <span class="badge"><i></i>Individuals सूची</span>
+                  <span class="badge ok"><i></i>Individual जोड़ें</span>
+                  <span class="badge warn"><i></i>Upcoming session</span>
                 </p>
 
-                <h3>D’abord : consulter la liste</h3>
+                <h3>पहला: Individuals सूची देखें</h3>
                 <ol>
-                  <li>Ouvrez <strong>Individus</strong>.</li>
-                  <li>Vous verrez une liste d’individus enregistrés.</li>
-                  <li>Appuyez sur une carte pour ouvrir <strong>Détails de l’individu</strong>.</li>
+                  <li><strong>Individuals</strong> खोलें।</li>
+                  <li>सेव किए गए individuals की सूची दिखेगी।</li>
+                  <li>किसी कार्ड पर टैप करके <strong>Individual Details</strong> खोलें।</li>
                 </ol>
 
-                <h3>Ensuite : ajouter un nouvel individu</h3>
+                <h3>दूसरा: नया individual जोड़ें</h3>
                 <ol>
-                  <li>Depuis la liste, appuyez sur <strong>+</strong> ou <strong>Ajouter</strong>.</li>
-                  <li>Renseignez les données :
+                  <li>लिस्ट स्क्रीन से <strong>+</strong> या <strong>Add</strong> दबाएँ।</li>
+                  <li>बेसिक डेटा भरें:
                     <ul>
-                      <li><strong>Prénom</strong> et <strong>Nom</strong> (obligatoires).</li>
-                      <li><strong>Genre</strong> (Homme/Femme).</li>
-                      <li><strong>Date de naissance</strong> (sélectionner une date).</li>
-                      <li><strong>Notes</strong> (optionnel).</li>
+                      <li><strong>First name</strong> और <strong>Last name</strong> (required)।</li>
+                      <li><strong>Gender</strong> (Male/Female)।</li>
+                      <li><strong>Date of birth</strong> (date picker से चुनें)।</li>
+                      <li><strong>Notes</strong> (optional)।</li>
                     </ul>
                   </li>
-                  <li>(Optionnel) Ajouter une photo de profil :
+                  <li>(Optional) प्रोफाइल फोटो जोड़ें:
                     <ul>
-                      <li><strong>Caméra</strong> ou <strong>Galerie</strong>.</li>
+                      <li><strong>Camera</strong> या <strong>Gallery</strong>।</li>
                     </ul>
                   </li>
-                  <li>(Optionnel) Infos du tuteur :
+                  <li>(Optional) Guardian जानकारी:
                     <ul>
-                      <li><strong>Nom du tuteur</strong> / <strong>Lien</strong> / <strong>E-mail du tuteur</strong></li>
+                      <li><strong>Guardian name</strong> / <strong>Relation</strong> / <strong>Guardian email</strong></li>
                     </ul>
                   </li>
-                  <li>Appuyez sur <strong>Enregistrer</strong>.</li>
+                  <li><strong>Save</strong> दबाकर individual को सूची में जोड़ें।</li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Lien avec le projet</strong>
+                  <strong>Project linkage</strong>
                   <p class="muted" style="margin:0">
-                    Si vous téléversez une photo d’individu, elle apparaîtra ensuite dans l’écran profil de l’individu.
-                    La fiche individu est la base de toutes les sessions et résultats.
+                    यदि आप individual फोटो अपलोड करते हैं, तो वह बाद में individual प्रोफाइल स्क्रीन में दिखती है।
+                    Individual रिकॉर्ड सेशन्स और परिणामों का base होता है।
                   </p>
                 </div>
 
-                <h3>Enfin : ouvrir une fiche individu (détails / profil)</h3>
+                <h3>तीसरा: individual फाइल खोलें (details / profile)</h3>
                 <ol>
-                  <li>Appuyez sur la carte de l’individu.</li>
-                  <li>Dans <strong>Détails de l’individu</strong> vous trouverez des actions rapides :
+                  <li>individual कार्ड पर टैप करें।</li>
+                  <li><strong>Individual Details</strong> में आपको quick actions मिलेंगे:
                     <ul>
-                      <li><strong>Démarrer une nouvelle session</strong> (voir 5-A).</li>
-                      <li><strong>Statut</strong> (si activé).</li>
-                      <li><strong>Ouvrir le profil</strong> (infos + photo).</li>
+                      <li><strong>Start a new session</strong> (5-A देखें)।</li>
+                      <li><strong>Review status</strong> (यदि enabled हो)।</li>
+                      <li><strong>Open profile</strong> (basic info + photo)।</li>
                     </ul>
                   </li>
-                  <li>En dessous : une liste de <strong>sessions</strong> ; appuyez sur une session pour ouvrir <strong>Résultats</strong> (voir 5-B).</li>
+                  <li>नीचे <strong>sessions</strong> की सूची होगी; किसी session पर टैप करके <strong>Session Results</strong> खोलें (5-B देखें)।</li>
                 </ol>
 
                 <details>
-                  <summary>Fonction Centre : planifier une session à venir</summary>
+                  <summary>Center फीचर: Upcoming session शेड्यूल करें</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Depuis la liste des individus (connecté en tant que <strong>Centre</strong>), vous pouvez utiliser
-                    <strong>Planifier la prochaine session</strong> :
+                    <strong>Center</strong> के रूप में साइन इन होने पर, आप Individuals list से
+                    <strong>Schedule next session</strong> उपयोग कर सकते हैं:
                   </p>
                   <ol>
-                    <li>Appuyez sur <strong>Planifier la prochaine session</strong> sur la carte.</li>
-                    <li>Choisissez la <strong>date</strong>, puis l’<strong>heure</strong>.</li>
-                    <li>Appuyez sur <strong>Enregistrer</strong>.</li>
+                    <li>individual कार्ड पर <strong>Schedule next session</strong> दबाएँ।</li>
+                    <li><strong>Date</strong> चुनें, फिर <strong>Time</strong>।</li>
+                    <li><strong>Save</strong> दबाएँ।</li>
                   </ol>
                   <p class="muted" style="margin:0">
-                    L’heure est enregistrée dans la fiche individu sous <code>next_session_at</code>.
+                    समय individual रिकॉर्ड में <code>next_session_at</code> के रूप में सेव होता है।
                   </p>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s5a">
-              <summary><span class="title">5-A) Créer une nouvelle session</span></summary>
+              <summary><span class="title">5-A) नई सेशन बनाना</span></summary>
               <div class="sec-body">
                 <p>
-                  <strong>Nouvelle session</strong> est l’écran central d’évaluation du projet.
-                  Une session inclut une <strong>photo</strong>, des <strong>réponses au questionnaire</strong>, et (optionnel) des <strong>thérapies</strong> et <strong>activités</strong>.
-                  Lors de l’enregistrement, les scores sont calculés et l’écran de résultats s’ouvre.
+                  <strong>New Session</strong> प्रोजेक्ट की core assessment स्क्रीन है।
+                  एक session में <strong>photo</strong>, <strong>questionnaire answers</strong>, और (optional) <strong>therapies</strong> एवं <strong>activities</strong> शामिल होते हैं।
+                  Save करने पर scores calculate होते हैं और results स्क्रीन खुलती है।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Analyse photo</span>
+                  <span class="badge"><i></i>Photo analysis</span>
                   <span class="badge"><i></i>Questionnaire</span>
-                  <span class="badge bad"><i></i>Activités</span>
-                  <span class="badge ok"><i></i>Analyser & enregistrer</span>
+                  <span class="badge bad"><i></i>Activities</span>
+                  <span class="badge ok"><i></i>Analyze &amp; Save</span>
                 </p>
 
                 <div class="callout">
-                  <strong>Comment accéder à cet écran ?</strong>
+                  <strong>इस स्क्रीन तक कैसे पहुँचें?</strong>
                   <p class="muted" style="margin:0">
-                    Depuis <strong>Détails de l’individu</strong>, appuyez sur <strong>Démarrer une nouvelle session</strong>.
+                    <strong>Individual Details</strong> से <strong>Start new session</strong> दबाएँ।
                   </p>
                 </div>
 
-                <h3>1) Ajouter une photo de session (requise pour l’analyse photo)</h3>
+                <h3>1) Session फोटो जोड़ें (photo analysis के लिए आवश्यक)</h3>
                 <ol>
-                  <li>Appuyez sur <strong>Capturer une photo</strong>.</li>
-                  <li>Choisissez : <strong>Caméra</strong> ou <strong>Galerie</strong>.</li>
-                  <li>Après sélection, le système analyse la photo.</li>
+                  <li><strong>Capture photo</strong> दबाएँ।</li>
+                  <li>Source चुनें: <strong>Camera</strong> या <strong>Gallery</strong>।</li>
+                  <li>फोटो चुनने के बाद सिस्टम फोटो का analysis करता है।</li>
                 </ol>
 
                 <details>
-                  <summary>Et si aucun visage n’est détecté ?</summary>
+                  <summary>अगर face detect नहीं हो?</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Si l’image ne contient pas un visage clair, vous pouvez voir « Aucun visage détecté ».
-                    Choisissez une autre photo ou prenez une photo plus nette.
+                    यदि image में स्पष्ट face नहीं है, तो “No face found” जैसा संदेश आ सकता है।
+                    दूसरा फोटो चुनें या clearer photo लें।
                   </p>
                 </details>
 
-                <h3>2) Remplir le questionnaire</h3>
+                <h3>2) Questionnaire भरें</h3>
                 <ol>
-                  <li>Vous verrez une liste de questions.</li>
-                  <li>Pour chaque question, choisissez une note de 1 à 5.</li>
-                  <li>Complétez toutes les questions requises pour des résultats plus précis.</li>
+                  <li>आपको प्रश्नों की सूची दिखेगी।</li>
+                  <li>हर प्रश्न के लिए 1 से 5 तक स्कोर चुनें।</li>
+                  <li>अधिक accurate results के लिए सभी required questions complete करें।</li>
                 </ol>
 
-                <h3>3) (Optionnel) Ajouter des thérapies à la session</h3>
+                <h3>3) (Optional) Session में therapies जोड़ें</h3>
                 <ol>
-                  <li>Ouvrez <strong>Thérapies</strong>.</li>
-                  <li>Activez une thérapie (interrupteur) pour l’inclure.</li>
-                  <li>Pour chaque thérapie, vous pouvez saisir :
+                  <li><strong>Therapies</strong> खोलें।</li>
+                  <li>therapy को include करने के लिए switch enable करें।</li>
+                  <li>हर therapy के लिए आप भर सकते हैं:
                     <ul>
-                      <li><strong>Objectif</strong></li>
+                      <li><strong>Goal</strong></li>
                       <li><strong>Notes</strong></li>
-                      <li><strong>Efficacité</strong> (1–5)</li>
+                      <li><strong>Effectiveness</strong> (1–5)</li>
                     </ul>
                   </li>
                 </ol>
 
-                <h3>4) Ajouter des activités</h3>
+                <h3>4) Activities जोड़ें</h3>
                 <ol>
-                  <li>Dans <strong>Activités</strong>, choisissez une activité.</li>
-                  <li>Définissez :
+                  <li><strong>Activities</strong> से activity चुनें।</li>
+                  <li>सेट करें:
                     <ul>
-                      <li><strong>Répétitions par jour</strong></li>
-                      <li><strong>Notes</strong> (optionnel)</li>
+                      <li><strong>Repeats per day</strong></li>
+                      <li><strong>Notes</strong> (optional)</li>
                     </ul>
                   </li>
-                  <li>Appuyez sur <strong>Ajouter l’activité</strong> pour l’ajouter à la liste.</li>
-                  <li>Vous pouvez supprimer une activité si nécessaire.</li>
+                  <li><strong>Add activity</strong> दबाकर session list में जोड़ें।</li>
+                  <li>ज़रूरत हो तो activity remove भी कर सकते हैं।</li>
                 </ol>
 
-                <h3>5) Enregistrer et ouvrir les résultats</h3>
+                <h3>5) Save करें और results खोलें</h3>
                 <ol>
-                  <li>Appuyez sur <strong>Analyser</strong>.</li>
-                  <li>La session est enregistrée avec des scores :
+                  <li><strong>Analyze</strong> दबाएँ।</li>
+                  <li>Session scores के साथ सेव होता है:
                     <ul>
-                      <li><strong>Score photo</strong></li>
-                      <li><strong>Score questionnaire</strong></li>
-                      <li><strong>Score activités</strong></li>
-                      <li><strong>Score combiné</strong></li>
+                      <li><strong>Photo score</strong></li>
+                      <li><strong>Questionnaire score</strong></li>
+                      <li><strong>Activities score</strong></li>
+                      <li><strong>Combined score</strong></li>
                     </ul>
                   </li>
-                  <li>Après l’enregistrement, vous êtes redirigé vers <strong>Résultats de session</strong>.</li>
+                  <li>Save के बाद आप <strong>Session Results</strong> पर redirect हो जाते हैं।</li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Note de sécurité (liée au projet)</strong>
+                  <strong>Security note (project-related)</strong>
                   <p class="muted" style="margin:0">
-                    La photo de session et les réponses du questionnaire sont gérées de manière sécurisée dans le projet
-                    (chiffrement/déchiffrement pour les utilisateurs autorisés). Un léger temps de chargement peut apparaître à l’ouverture.
+                    Session फोटो और questionnaire answers को प्रोजेक्ट में securely handle किया जाता है (authorized viewers के लिए encryption/decryption),
+                    इसलिए results खोलते समय थोड़ा extra loading time दिख सकता है।
                   </p>
                 </div>
               </div>
             </details>
 
             <details class="policy-sec" id="s5b">
-              <summary><span class="title">5-B) Résultats de session</span></summary>
+              <summary><span class="title">5-B) सेशन परिणाम</span></summary>
               <div class="sec-body">
                 <p>
-                  <strong>Résultats de session</strong> affiche les détails après l’enregistrement : scores, photo (si disponible),
-                  et réponses au questionnaire en mode <strong>lecture seule</strong>, ainsi que les thérapies et activités enregistrées.
+                  <strong>Session Results</strong> सेव करने के बाद सेशन की जानकारी दिखाता है: scores, session photo (यदि हो),
+                  और questionnaire answers <strong>read-only</strong> मोड में, साथ ही therapies और activities।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Résultats</span>
-                  <span class="badge"><i></i>Photo de session</span>
-                  <span class="badge warn"><i></i>Réponses du questionnaire</span>
-                  <span class="badge ok"><i></i>Thérapies &amp; activités</span>
+                  <span class="badge"><i></i>Results</span>
+                  <span class="badge"><i></i>Session फोटो</span>
+                  <span class="badge warn"><i></i>Questionnaire answers</span>
+                  <span class="badge ok"><i></i>Therapies &amp; Activities</span>
                 </p>
 
-                <h3>Comment ouvrir les résultats ?</h3>
+                <h3>Results कैसे खोलें?</h3>
                 <ol>
-                  <li>Ouvrez <strong>Détails de l’individu</strong>.</li>
-                  <li>Dans la liste des sessions, appuyez sur une session.</li>
-                  <li><strong>Résultats de session</strong> s’ouvre.</li>
+                  <li><strong>Individual Details</strong> खोलें।</li>
+                  <li>Sessions list में किसी session पर टैप करें।</li>
+                  <li><strong>Session Results</strong> खुल जाएगा।</li>
                 </ol>
 
-                <h3>Que verrez-vous ?</h3>
+                <h3>आप क्या देखेंगे?</h3>
                 <ol>
-                  <li><strong>En haut</strong> : date/heure et résumé rapide.</li>
-                  <li><strong>Scores</strong> : Photo / Questionnaire / Activités / Combiné (0 à 100).</li>
-                  <li><strong>Photo</strong> (si enregistrée) : affichée après chargement et déchiffrement (utilisateurs autorisés).</li>
-                  <li><strong>Réponses</strong> : affichées par question (1–5) avec un cadenas <strong>🔒</strong> (lecture seule).</li>
-                  <li><strong>Thérapies</strong> : objectif, notes, efficacité.</li>
-                  <li><strong>Activités</strong> : répétitions/jour et notes.</li>
+                  <li><strong>Top section</strong>: session date/time और summary।</li>
+                  <li><strong>Scores</strong>: Photo / Questionnaire / Activities / Combined (0–100)।</li>
+                  <li><strong>Session photo</strong> (यदि सेव है): authorized users के लिए load + decrypt होने के बाद दिखेगा।</li>
+                  <li><strong>Questionnaire answers</strong>: प्रति प्रश्न (1–5) और lock icon <strong>🔒</strong> (read-only)।</li>
+                  <li><strong>Therapies</strong>: goal, notes, effectiveness।</li>
+                  <li><strong>Activities</strong>: repeats/day और notes (यदि हों)।</li>
                 </ol>
 
                 <details>
-                  <summary>Pourquoi la photo ne s’affiche parfois pas ?</summary>
+                  <summary>कभी-कभी session photo क्यों नहीं दिखता?</summary>
                   <div class="hr"></div>
                   <ul>
-                    <li class="muted">La session a pu être enregistrée sans photo.</li>
-                    <li class="muted">Un délai peut exister pendant le chargement/déchiffrement.</li>
-                    <li class="muted">Le compte actuel peut ne pas avoir les droits/la clé pour l’afficher (logique de partage).</li>
+                    <li class="muted">Session बिना photo के सेव हुआ हो सकता है।</li>
+                    <li class="muted">Load/decrypt के दौरान delay हो सकता है।</li>
+                    <li class="muted">Current account के पास permission/key नहीं हो (sharing logic पर निर्भर)।</li>
                   </ul>
                 </details>
 
                 <div class="callout">
-                  <strong>Lien des résultats avec les autres écrans</strong>
+                  <strong>Results का अन्य स्क्रीन से संबंध</strong>
                   <p class="muted" style="margin:0">
-                    Les résultats sont accessibles depuis <strong>Détails de l’individu</strong> (liste des sessions)
-                    et peuvent être utilisés ensuite par des résumés de <strong>statut</strong> et des analyses de performance.
+                    Session results सीधे <strong>Individual Details</strong> (sessions list) से linked हैं,
+                    और जहाँ enabled हो वहाँ <strong>Status</strong> summaries और performance analytics में उपयोग हो सकते हैं।
                   </p>
                 </div>
               </div>
             </details>
 
             <details class="policy-sec" id="s5c">
-              <summary><span class="title">5-C) Tuteur : annuaire des centres & envoyer une demande de réservation</span></summary>
+              <summary><span class="title">5-C) Guardian: Centers Directory और Booking Request भेजें</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Annuaire des centres</span> <span class="badge ok"><i></i>Demandes</span></p>
+                <p><span class="badge"><i></i>Centers Directory</span> <span class="badge ok"><i></i>Booking requests</span></p>
 
                 <ol>
-                  <li>Ouvrez <strong>Annuaire des centres</strong>.</li>
-                  <li>Sélectionnez un pays et utilisez la recherche pour filtrer.</li>
-                  <li>Vous verrez des cartes de centre avec les données publiées (description/adresse/téléphone/liens/maps… selon le centre).</li>
-                  <li>Appuyez sur <strong>Contacter</strong> pour voir les options :
+                  <li><strong>Centers Directory</strong> खोलें।</li>
+                  <li>Country चुनें और search से results filter करें।</li>
+                  <li>आपको center cards दिखेंगे जिनमें published data (description/address/phone/links/maps…) होगा।</li>
+                  <li><strong>Contact</strong> दबाकर options देखें:
                     <ul>
-                      <li>Appeler</li>
-                      <li>Localisation (si disponible)</li>
-                      <li>Ouvrir Google Maps</li>
+                      <li>Call</li>
+                      <li>Location (यदि उपलब्ध हो)</li>
+                      <li>Google Maps खोलें</li>
                     </ul>
                   </li>
-                  <li>Pour envoyer une demande : appuyez sur <strong>Demande de réservation</strong> sur la carte du centre.</li>
-                  <li>Remplissez la demande :
+                  <li>Booking request भेजने के लिए: center card पर <strong>Booking Request</strong> दबाएँ।</li>
+                  <li>Request भरें:
                     <ul>
-                      <li><strong>Heure souhaitée</strong> : choisir la date puis l’heure.</li>
-                      <li><strong>Durée</strong> : <code>30 / 45 / 60 / 90 / 120</code> minutes.</li>
-                      <li><strong>Message</strong> : décrivez votre besoin.</li>
+                      <li><strong>Preferred time</strong>: date चुनें फिर time।</li>
+                      <li><strong>Duration</strong>: <code>30 / 45 / 60 / 90 / 120</code> मिनट।</li>
+                      <li><strong>Message</strong>: अपनी ज़रूरत लिखें।</li>
                     </ul>
                   </li>
-                  <li>Appuyez sur <strong>Envoyer</strong>. La demande passe en <strong>En attente</strong>.</li>
+                  <li><strong>Send</strong> दबाएँ। Request का स्टेटस <strong>Pending</strong> हो जाता है।</li>
                 </ol>
               </div>
             </details>
 
             <details class="policy-sec" id="s5d">
-              <summary><span class="title">5-D) Tuteur : suivre les réservations & répondre à un report</span></summary>
+              <summary><span class="title">5-D) Guardian: Bookings ट्रैक करें और Reschedule पर प्रतिक्रिया दें</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Mes réservations</span> <span class="badge warn"><i></i>Action requise</span></p>
+                <p><span class="badge"><i></i>My bookings</span> <span class="badge warn"><i></i>Needs action</span></p>
 
                 <ol>
-                  <li>Ouvrez <strong>Mes réservations</strong>.</li>
-                  <li>Onglets principaux :
+                  <li><strong>My Bookings</strong> खोलें।</li>
+                  <li>Main tabs:
                     <ul>
-                      <li><strong>En attente</strong> : en attente de réponse du centre.</li>
-                      <li><strong>Action requise</strong> : le centre a proposé une nouvelle heure.</li>
-                      <li><strong>Approuvées</strong> : rendez-vous confirmés.</li>
+                      <li><strong>Pending</strong>: center के जवाब का इंतजार।</li>
+                      <li><strong>Needs action</strong>: center ने नया time propose किया है; आपकी action चाहिए।</li>
+                      <li><strong>Approved</strong>: confirmed appointments।</li>
                     </ul>
                   </li>
-                  <li>Dans <strong>Action requise</strong> :
+                  <li><strong>Needs action</strong> में:
                     <ul>
-                      <li>Vérifiez la nouvelle heure proposée et l’ancienne (si affichée).</li>
-                      <li>Appuyez sur <strong>Accepter</strong> pour valider.</li>
-                      <li>Ou appuyez sur <strong>Refuser</strong> pour rejeter.</li>
+                      <li>proposed time और previous time (यदि दिखे) review करें।</li>
+                      <li><strong>Accept</strong> दबाकर नया time approve करें।</li>
+                      <li>या <strong>Decline</strong> दबाकर reject करें।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <details>
-                  <summary>Signification rapide des statuts</summary>
+                  <summary>Status का अर्थ (Quick)</summary>
                   <div class="hr"></div>
                   <ul>
-                    <li><strong>pending</strong> : en attente de réponse du centre</li>
-                    <li><strong>approved</strong> : rendez-vous confirmé</li>
-                    <li><strong>rejected</strong> : rejeté (une raison peut apparaître)</li>
-                    <li><strong>rescheduled</strong> : nouvelle heure proposée (action du tuteur requise)</li>
+                    <li><strong>pending</strong>: center response pending</li>
+                    <li><strong>approved</strong>: appointment confirmed</li>
+                    <li><strong>rejected</strong>: rejected (reason दिख सकता है)</li>
+                    <li><strong>rescheduled</strong>: center ने नया time propose किया (आपकी action needed)</li>
                   </ul>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s6">
-              <summary><span class="title">6) Centre : gestion du centre & archive</span></summary>
+              <summary><span class="title">6) Center: Center Management और Archive</span></summary>
               <div class="sec-body">
                 <p>
-                  <strong>Gestion du centre</strong> sert à partager des éléments du compte centre
-                  (comme <strong>Individus</strong> et <strong>Thérapies</strong>) avec d’autres comptes par e-mail
-                  (Tuteur / Formateur / etc.). Elle inclut aussi un bouton direct vers <strong>Archive</strong>.
+                  <strong>Center Management</strong> में center अकाउंट से items share किए जाते हैं
+                  (जैसे <strong>Individuals</strong> और <strong>Therapies</strong>) अन्य अकाउंट्स के साथ ईमेल द्वारा
+                  (Guardian / Trainer / आदि)। इसी स्क्रीन में <strong>Archive</strong> खोलने का बटन भी होता है।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Cibles de partage</span>
-                  <span class="badge"><i></i>Individus</span>
-                  <span class="badge"><i></i>Thérapies</span>
+                  <span class="badge"><i></i>Sharing targets</span>
+                  <span class="badge"><i></i>Individuals</span>
+                  <span class="badge"><i></i>Therapies</span>
                   <span class="badge ok"><i></i>Archive</span>
                 </p>
 
                 <div class="callout">
-                  <strong>Comment accéder à cet écran ?</strong>
+                  <strong>इस स्क्रीन तक कैसे पहुँचें?</strong>
                   <p class="muted" style="margin:0">
-                    Depuis un compte <strong>Centre</strong> : ouvrez <strong>Profil</strong>, puis dans Outils du centre choisissez
-                    <strong>Gestion du centre</strong>. Vous pouvez aussi y accéder depuis les raccourcis d’accueil (si disponibles).
+                    <strong>Center</strong> अकाउंट से: <strong>Profile</strong> खोलें, फिर Center Tools के अंतर्गत
+                    <strong>Center Management</strong> चुनें।
                   </p>
                 </div>
 
-                <h3>1) Ajouter une cible de partage (e-mail)</h3>
+                <h3>1) Sharing target (email) जोड़ें</h3>
                 <ol>
-                  <li>En haut, trouvez <strong>Partager avec des comptes</strong>.</li>
-                  <li>Saisissez l’<strong>e-mail</strong> cible.</li>
-                  <li>(Optionnel) Saisissez un <strong>nom</strong> pour mieux reconnaître.</li>
-                  <li>Sélectionnez le <strong>type d’utilisateur</strong> :
-                    <code>Tuteur / Formateur / Centre / Autre</code>
+                  <li>ऊपर <strong>Share with accounts</strong> सेक्शन ढूँढें।</li>
+                  <li>target <strong>email</strong> दर्ज करें।</li>
+                  <li>(Optional) पहचान के लिए <strong>name</strong> दर्ज करें।</li>
+                  <li><strong>User type</strong> चुनें:
+                    <code>Guardian / Trainer / Center / Other</code>
                   </li>
-                  <li>Appuyez sur <strong>Enregistrer</strong> pour l’ajouter à la liste.</li>
+                  <li><strong>Save</strong> दबाकर <strong>Sharing targets</strong> सूची में जोड़ें।</li>
                 </ol>
 
                 <details>
-                  <summary>Note importante sur la “sélection d’une cible”</summary>
+                  <summary>“Sharing target select” के बारे में महत्वपूर्ण</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Quand vous appuyez sur une cible dans <strong>Cibles de partage</strong>, elle devient sélectionnée.
-                    L’application utilise la cible sélectionnée pour indiquer quels éléments sont <strong>déjà partagés</strong>.
-                    C’est plus précis quand <strong>une seule</strong> cible est sélectionnée.
+                    जब आप <strong>Sharing targets</strong> में किसी target पर टैप करते हैं, वह selected हो जाता है।
+                    ऐप selected target के आधार पर items के <strong>already shared</strong> होने का संकेत देता है।
+                    यह तब सबसे accurate होता है जब <strong>केवल एक</strong> target selected हो।
                   </p>
                 </details>
 
-                <h3>2) Recherche & filtres</h3>
+                <h3>2) Center Management में Search और Filters</h3>
                 <ol>
-                  <li>Utilisez <strong>Recherche</strong> pour taper un nom d’individu/thérapie ou un e-mail/nom.</li>
-                  <li>Choisissez où chercher :
+                  <li><strong>Search</strong> में individual/therapy name या email/name टाइप करें।</li>
+                  <li>Search scope चुनें:
                     <ul>
-                      <li><strong>Individus</strong></li>
-                      <li><strong>Thérapies</strong></li>
-                      <li><strong>E-mails / Comptes</strong></li>
+                      <li><strong>Individuals</strong></li>
+                      <li><strong>Therapies</strong></li>
+                      <li><strong>Emails / Accounts</strong></li>
                     </ul>
                   </li>
-                  <li>Pour effacer, utilisez le bouton de suppression dans le champ.</li>
+                  <li>Search साफ करने के लिए clear बटन उपयोग करें।</li>
                 </ol>
 
-                <h3>3) Partager des individus/thérapies avec la cible sélectionnée</h3>
+                <h3>3) Selected target के साथ individuals/therapies share करें</h3>
                 <ol>
-                  <li>Sélectionnez une cible dans <strong>Cibles de partage</strong>.</li>
-                  <li>Sélectionnez des individus via cases à cocher.</li>
-                  <li>Sélectionnez des thérapies via cases à cocher.</li>
-                  <li>Appuyez sur <strong>Partager la sélection</strong>.</li>
-                  <li>Après partage :
+                  <li><strong>Sharing targets</strong> से target select करें।</li>
+                  <li>Checkboxes से individuals select करें।</li>
+                  <li>Checkboxes से therapies select करें।</li>
+                  <li><strong>Share selected</strong> दबाएँ।</li>
+                  <li>Share के बाद:
                     <ul>
-                      <li>Vous pouvez voir une icône <strong>🔗</strong> sur les éléments partagés.</li>
-                      <li>Vous pouvez voir <strong>Déjà partagé</strong> quand une seule cible est sélectionnée.</li>
+                      <li>shared items पर <strong>🔗</strong> icon दिख सकता है।</li>
+                      <li>एक target selected होने पर <strong>Already shared</strong> दिख सकता है।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Deux conditions requises avant partager/départager</strong>
+                  <strong>Share/Unshare से पहले 2 जरूरी शर्तें</strong>
                   <ul class="muted" style="margin:0; padding-left:18px">
-                    <li>Vous devez sélectionner une <strong>cible de partage</strong> d’abord.</li>
-                    <li>Vous devez sélectionner <strong>au moins un individu ou une thérapie</strong>.</li>
+                    <li>पहले एक <strong>sharing target</strong> select करना जरूरी है।</li>
+                    <li>कम से कम <strong>एक individual या therapy</strong> select करना जरूरी है।</li>
                   </ul>
                 </div>
 
-                <h3>4) Départager (retirer le partage)</h3>
+                <h3>4) Unshare (sharing हटाएँ)</h3>
                 <ol>
-                  <li>Sélectionnez la même cible (e-mail).</li>
-                  <li>Sélectionnez les individus/thérapies à retirer.</li>
-                  <li>Appuyez sur <strong>Retirer le partage</strong>.</li>
+                  <li>वही target (email) select करें।</li>
+                  <li>unshare करने वाले individuals/therapies select करें।</li>
+                  <li><strong>Unshare selected</strong> दबाएँ।</li>
                 </ol>
 
-                <h3>5) Lien vers Archive depuis Gestion du centre</h3>
+                <h3>5) Center Management से Archive खोलना</h3>
                 <p class="muted">
-                  En bas de <strong>Gestion du centre</strong>, un bouton <strong>Archive</strong> ouvre l’écran d’archive.
+                  Center Management के नीचे <strong>Archive</strong> बटन होता है जो center archive स्क्रीन खोलता है।
                 </p>
 
                 <ol>
-                  <li>Appuyez sur <strong>Archive</strong> (icône archive).</li>
-                  <li>Vous arrivez sur <strong>Archive du centre</strong> (individus/éléments archivés).</li>
-                  <li>Appuyez sur un élément archivé pour voir les <strong>sessions archivées</strong>.</li>
-                  <li>Dans une session archivée, vous pouvez voir <strong>Restaurer</strong> pour la remettre dans la fiche d’origine.</li>
-                  <li>Vous pouvez supprimer un élément d’archive via le bouton (🗑️).</li>
+                  <li><strong>Archive</strong> (archive icon) दबाएँ।</li>
+                  <li><strong>Center Archive</strong> खुलेगा और archived individuals/items दिखेंगे।</li>
+                  <li>किसी archived item पर टैप करके details और <strong>archived sessions</strong> देखें।</li>
+                  <li>किसी archived session के अंदर <strong>Restore</strong> दिख सकता है जिससे वह original record में वापस जाता है।</li>
+                  <li>सूची से delete (🗑️) करके archive item हटाया जा सकता है।</li>
                 </ol>
 
                 <details>
-                  <summary>Que signifie “Restaurer une session” ?</summary>
+                  <summary>Archive में “Restore session” का मतलब?</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Restaurer déplace la session archivée vers la fiche individu d’origine
-                    (selon les identifiants enregistrés), afin qu’elle réapparaisse dans la liste des sessions.
+                    Restore archived session को archive path से हटाकर original individual record में वापस copy/move करता है
+                    (archive document में saved IDs के आधार पर), ताकि वह session फिर से sessions list में दिखाई दे।
                   </p>
                 </details>
-
               </div>
             </details>
 
             <details class="policy-sec" id="s6a">
-              <summary><span class="title">6-A) Centre : fiche publique (Publier/Masquer dans l’annuaire)</span></summary>
+              <summary><span class="title">6-A) Center: Public Listing (Centers Directory में Publish/Hide)</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Fiche publique</span> <span class="badge ok"><i></i>Publié</span></p>
+                <p><span class="badge"><i></i>Public center page</span> <span class="badge ok"><i></i>Published</span></p>
 
                 <ol>
-                  <li>Ouvrez <strong>Page publique du centre</strong>.</li>
-                  <li>Renseignez les champs requis :
+                  <li><strong>Public Center Page</strong> खोलें।</li>
+                  <li>Required fields भरें:
                     <ul>
-                      <li><strong>Jours de travail</strong> : sélectionner les jours.</li>
-                      <li><strong>Horaires</strong> : ex. 09:00 - 17:00.</li>
-                      <li><strong>Adresse</strong> : ville/quartier/rue…</li>
-                      <li><strong>Description</strong> : résumé des services.</li>
-                      <li><strong>Téléphone</strong> : numéro de contact (format international conseillé).</li>
-                      <li><strong>Lien Google Maps</strong> : requis.</li>
-                      <li><strong>Site web</strong> : optionnel (http/https valide).</li>
+                      <li><strong>Work days</strong>: काम करने वाले दिन चुनें।</li>
+                      <li><strong>Work hours</strong>: जैसे 9:00 AM - 5:00 PM।</li>
+                      <li><strong>Address</strong>: city/area/street…</li>
+                      <li><strong>Description</strong>: services का छोटा विवरण।</li>
+                      <li><strong>Phone</strong>: contact number (international format बेहतर)।</li>
+                      <li><strong>Google Maps link</strong>: यहाँ required।</li>
+                      <li><strong>Website</strong>: optional (valid http/https होना चाहिए)।</li>
                     </ul>
                   </li>
-                  <li>Remplissage automatique du lien Maps :
+                  <li>Maps link auto-fill:
                     <ul>
-                      <li>Appuyez sur <strong>Utiliser la position actuelle</strong>.</li>
-                      <li>Autorisez la localisation si demandé.</li>
-                      <li>Un lien Maps est généré via recherche par coordonnées.</li>
+                      <li><strong>Use current location</strong> दबाएँ।</li>
+                      <li>माँगे जाने पर location permission allow करें।</li>
+                      <li>coordinates के आधार पर Maps लिंक generate होगा।</li>
                     </ul>
                   </li>
-                  <li>Options d’enregistrement :
+                  <li>Save options:
                     <ul>
-                      <li><strong>Publier</strong> : afficher dans l’annuaire.</li>
-                      <li><strong>Enregistrer en brouillon</strong> : enregistrer sans publier (masqué).</li>
-                      <li><strong>Masquer</strong> : dépublier (retirer de l’annuaire).</li>
+                      <li><strong>Publish</strong>: directory में दिखाएँ।</li>
+                      <li><strong>Save as draft</strong>: सेव करें लेकिन publish न करें (hidden)।</li>
+                      <li><strong>Hide</strong>: unpublish (directory से हटाएँ)।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Note</strong>
+                  <strong>नोट</strong>
                   <p class="muted" style="margin:0">
-                    Le statut (Publié / Masqué) apparaît en haut de l’écran et vous pouvez modifier les infos même en étant publié.
+                    Listing status (Published / Hidden) स्क्रीन के top पर दिखता है, और आप published रहते हुए भी डेटा update कर सकते हैं।
                   </p>
                 </div>
               </div>
             </details>
 
             <details class="policy-sec" id="s7">
-              <summary><span class="title">7) Centre : gestion des réservations (Approuver / Rejeter / Reporter)</span></summary>
+              <summary><span class="title">7) Center: Booking Management (Approve / Reject / Reschedule)</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Gestion des réservations</span> <span class="badge warn"><i></i>Demandes</span></p>
+                <p><span class="badge"><i></i>Booking management</span> <span class="badge warn"><i></i>Requests</span></p>
 
                 <ol>
-                  <li>Ouvrez <strong>Gestion des réservations</strong>.</li>
-                  <li>Onglets :
+                  <li><strong>Booking Management</strong> खोलें।</li>
+                  <li>Tabs दिखेंगे:
                     <ul>
-                      <li><strong>Demandes</strong> : nouvelles demandes ou reports en attente de réponse du tuteur.</li>
-                      <li><strong>Planning</strong> : réservations approuvées, triées par date/heure.</li>
+                      <li><strong>Requests</strong>: नई requests या reschedule requests (guardian response pending)।</li>
+                      <li><strong>Schedule</strong>: approved bookings (appointment time के अनुसार)।</li>
                     </ul>
                   </li>
 
-                  <li>Dans <strong>Demandes</strong> :
+                  <li><strong>Requests</strong> में:
                     <ul>
-                      <li>Ouvrez une demande pour voir les détails (expéditeur/message/heure souhaitée/durée).</li>
-                      <li>Choisissez une action :
+                      <li>किसी request को खोलकर details देखें (sender/message/preferred time/duration)।</li>
+                      <li>Action चुनें:
                         <ul>
-                          <li><strong>Approuver</strong> : sélectionner date/heure finale + durée, puis confirmer.</li>
-                          <li><strong>Reporter</strong> : proposer une nouvelle heure (le tuteur doit accepter/refuser).</li>
-                          <li><strong>Rejeter</strong> : saisir une raison et confirmer.</li>
+                          <li><strong>Approve</strong>: final date/time + duration चुनें और confirm करें।</li>
+                          <li><strong>Reschedule</strong>: नया time propose करें (guardian को accept/decline करना होगा)।</li>
+                          <li><strong>Reject</strong>: reason दें और confirm करें।</li>
                         </ul>
                       </li>
                     </ul>
                   </li>
 
-                  <li>Dans <strong>Planning</strong> :
+                  <li><strong>Schedule</strong> में:
                     <ul>
-                      <li>Les rendez-vous confirmés apparaissent avec heure et durée.</li>
-                      <li>Vous pouvez aussi <strong>Reporter</strong> depuis le planning (proposer une nouvelle heure).</li>
+                      <li>Confirmed appointments time और duration के साथ दिखेंगे।</li>
+                      <li>Schedule tab से भी <strong>Reschedule</strong> कर सकते हैं (नया time propose)।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <details>
-                  <summary>Que se passe-t-il lors d’un “report” ?</summary>
+                  <summary>“Reschedule” पर क्या होता है?</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Le centre propose une nouvelle heure, la réservation passe en <code>rescheduled</code>,
-                    et le tuteur doit accepter ou refuser depuis l’onglet <strong>Action requise</strong>.
+                    Center नया time propose करता है, booking <code>rescheduled</code> हो जाती है,
+                    और guardian को <strong>Needs action</strong> tab से accept या decline करना होता है।
                   </p>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s8">
-              <summary><span class="title">8) Centre : écran de performance</span></summary>
+              <summary><span class="title">8) Center: Performance स्क्रीन</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Performance</span> <span class="badge"><i></i>Analytique</span></p>
+                <p><span class="badge"><i></i>Performance</span> <span class="badge"><i></i>Analytics</span></p>
 
                 <ol>
-                  <li>Ouvrez <strong>Performance du centre</strong>.</li>
-                  <li>Vous verrez des cartes de résumé telles que :
+                  <li><strong>Center Performance</strong> खोलें।</li>
+                  <li>Summary cards जैसे:
                     <ul>
-                      <li>Score de performance (0–100).</li>
-                      <li>Nombre total d’individus.</li>
-                      <li>Nombre total de sessions (et sessions des 30/90 derniers jours).</li>
-                      <li>Sessions à venir dans les 7 prochains jours.</li>
-                      <li>Individus sans sessions, ou sans session à venir.</li>
+                      <li>Center performance score (0–100)।</li>
+                      <li>Total individuals।</li>
+                      <li>Total sessions (और last 30/90 days में sessions)।</li>
+                      <li>7 दिनों में upcoming sessions।</li>
+                      <li>Individuals जिनके कोई sessions नहीं, या upcoming session नहीं।</li>
                     </ul>
                   </li>
-                  <li>Changez le <strong>filtre de période</strong> (Tout / 30 derniers jours / 90 derniers jours).</li>
+                  <li><strong>Time filter</strong> (All / Last 30 / Last 90) बदलकर data subset देखें।</li>
                 </ol>
               </div>
             </details>
 
             <details class="policy-sec" id="s9">
-              <summary><span class="title">9) Centre : archive</span></summary>
+              <summary><span class="title">9) Center: Archive</span></summary>
               <div class="sec-body">
-                <p><span class="badge"><i></i>Archive</span> <span class="badge warn"><i></i>Individus archivés</span></p>
+                <p><span class="badge"><i></i>Archive</span> <span class="badge warn"><i></i>Archived individuals</span></p>
                 <p class="muted">
-                  Vous pouvez accéder à <strong>Archive</strong> directement depuis <strong>Gestion du centre</strong> via le bouton d’archive.
+                  आप <strong>Center Management</strong> से archive button दबाकर सीधे <strong>Archive</strong> तक पहुँच सकते हैं।
                 </p>
 
                 <ol>
-                  <li>Ouvrez <strong>Archive</strong>.</li>
-                  <li>Vous verrez une liste d’individus archivés (si existant).</li>
-                  <li>Chaque élément affiche :
+                  <li><strong>Archive</strong> खोलें।</li>
+                  <li>Archived individuals की सूची दिखेगी (यदि हों)।</li>
+                  <li>हर item में:
                     <ul>
-                      <li>Nom de l’individu (si enregistré).</li>
-                      <li>Source d’archivage (nom/e-mail si disponible).</li>
-                      <li>Date d’archivage.</li>
+                      <li>Individual name (यदि archive data में सेव हो)।</li>
+                      <li>किससे archive हुआ (name/email यदि उपलब्ध)।</li>
+                      <li>Archive date।</li>
                     </ul>
                   </li>
-                  <li>Actions :
+                  <li>Actions:
                     <ul>
-                      <li>Appuyez sur un élément pour ouvrir les sessions archivées.</li>
-                      <li>Supprimer (🗑️) retire l’archive de la liste.</li>
+                      <li>किसी item पर टैप करके उस individual के archived sessions देखें।</li>
+                      <li>Delete (🗑️) सूची से archive document हटाता है।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <details>
-                  <summary>Restaurer une session depuis l’archive</summary>
+                  <summary>Archive से session restore</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Le projet inclut une logique pour restaurer une session archivée vers l’individu d’origine
-                    (copie des données/réponses selon l’implémentation de stockage/chiffrement).
+                    प्रोजेक्ट में logic शामिल है जिससे archived session को original individual के तहत वापस restore किया जा सकता है
+                    (storage/encryption implementation पर निर्भर करते हुए data/answers copy होते हैं)।
                   </p>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s10">
-              <summary><span class="title">10) Admin : demandes des centres & vérification</span></summary>
+              <summary><span class="title">10) Admin: Center Requests और Verification</span></summary>
               <div class="sec-body">
                 <p>
-                  Le compte <strong>Admin</strong> dans <strong>Infinite Aura</strong> est responsable de
-                  l’examen des <strong>nouvelles inscriptions de centres</strong> et du contrôle de l’état d’un compte centre
-                  (approuver / rejeter / geler / demander un re-téléversement) afin de garantir la fiabilité des centres publiés.
+                  <strong>Infinite Aura</strong> में <strong>Admin</strong> अकाउंट नए center registrations को review करता है और
+                  center account status नियंत्रित करता है (approve / reject / freeze / document re-upload request) ताकि
+                  published centers भरोसेमंद रहें।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Panneau admin</span>
-                  <span class="badge warn"><i></i>Vérification</span>
-                  <span class="badge ok"><i></i>Approuver / Geler</span>
-                  <span class="badge bad"><i></i>Rejeter</span>
+                  <span class="badge"><i></i>Admin panel</span>
+                  <span class="badge warn"><i></i>Verification</span>
+                  <span class="badge ok"><i></i>Approve / Freeze</span>
+                  <span class="badge bad"><i></i>Reject</span>
                 </p>
 
                 <div class="callout">
-                  <strong>Comment accéder à cet écran ?</strong>
+                  <strong>इस स्क्रीन तक कैसे पहुँचें?</strong>
                   <p class="muted" style="margin:0">
-                    Depuis un compte <strong>Admin</strong> : ouvrez le tableau de bord admin puis allez à <strong>Gestion des centres</strong>.
+                    <strong>Admin</strong> अकाउंट से: admin dashboard खोलें और <strong>Centers Management</strong> पर जाएँ।
                   </p>
                 </div>
 
-                <h3>1) États d’un centre dans le projet</h3>
+                <h3>1) प्रोजेक्ट में center states</h3>
                 <ul>
-                  <li><code>verification_status</code> :
+                  <li><code>verification_status</code>:
                     <ul>
-                      <li><strong>pending</strong> : nouveau centre en attente</li>
-                      <li><strong>approved</strong> : vérifié et autorisé à publier/recevoir des réservations</li>
-                      <li><strong>rejected</strong> : rejeté (re-téléversement possible)</li>
+                      <li><strong>pending</strong>: नया center review के लिए pending</li>
+                      <li><strong>approved</strong>: verified; publish/receive bookings allowed</li>
+                      <li><strong>rejected</strong>: rejected (re-upload allow हो सकता है)</li>
                     </ul>
                   </li>
-                  <li><code>account_status</code> :
+                  <li><code>account_status</code>:
                     <ul>
-                      <li><strong>active</strong> : compte actif</li>
-                      <li><strong>frozen</strong> : accès restreint jusqu’au dégel</li>
+                      <li><strong>active</strong>: account active</li>
+                      <li><strong>frozen</strong>: restricted until unfreezed</li>
                     </ul>
                   </li>
                 </ul>
 
-                <h3>2) Examiner un nouveau centre</h3>
+                <h3>2) नया center review करें</h3>
                 <ol>
-                  <li>Ouvrez le filtre/onglet <strong>En attente</strong>.</li>
-                  <li>Appuyez sur une carte centre pour ouvrir les détails.</li>
-                  <li>Vérifiez :
+                  <li><strong>Pending</strong> filter/tab खोलें।</li>
+                  <li>center card पर टैप करके details खोलें।</li>
+                  <li>Review करें:
                     <ul>
-                      <li>Nom du centre, e-mail, pays</li>
-                      <li>Documents de vérification téléversés</li>
+                      <li>Center name, email, country</li>
+                      <li>Uploaded verification documents</li>
                     </ul>
                   </li>
                 </ol>
 
                 <div class="callout">
-                  <strong>Actions principales</strong>
+                  <strong>Admin actions</strong>
                   <ul class="muted" style="margin:0; padding-left:18px">
-                    <li><strong>Approuver</strong> : définir la vérification à <strong>approved</strong>.</li>
-                    <li><strong>Rejeter</strong> : définir à <strong>rejected</strong> + raison optionnelle.</li>
-                    <li><strong>Demander un re-téléversement</strong> : demander de nouveaux documents.</li>
+                    <li><strong>Approve</strong>: verification को <strong>approved</strong> सेट करें।</li>
+                    <li><strong>Reject</strong>: verification को <strong>rejected</strong> सेट करें और reason store कर सकते हैं।</li>
+                    <li><strong>Request re-upload</strong>: updated verification documents अपलोड करने को कहें।</li>
                   </ul>
                 </div>
 
-                <h3>3) Geler / Dégeler un centre</h3>
+                <h3>3) Freeze / Unfreeze</h3>
                 <ol>
-                  <li>Depuis la carte/détails, appuyez sur <strong>Geler</strong>.</li>
-                  <li><code>account_status</code> devient <strong>frozen</strong>.</li>
-                  <li>Pour rétablir, appuyez sur <strong>Dégeler</strong> afin de revenir à <strong>active</strong>.</li>
+                  <li>Center card/details से <strong>Freeze</strong> दबाएँ।</li>
+                  <li><code>account_status</code> <strong>frozen</strong> हो जाता है।</li>
+                  <li>Access वापस देने के लिए <strong>Unfreeze</strong> दबाएँ ताकि status फिर <strong>active</strong> हो जाए।</li>
                 </ol>
 
                 <details>
-                  <summary>Quand geler au lieu de rejeter ?</summary>
+                  <summary>Reject के बजाय Freeze कब?</summary>
                   <div class="hr"></div>
                   <ul>
-                    <li class="muted"><strong>Rejeter</strong> : généralement lors de la première vérification si documents invalides/manquants.</li>
-                    <li class="muted"><strong>Geler</strong> : restriction temporaire après qu’un compte a été actif.</li>
+                    <li class="muted"><strong>Reject</strong>: initial review के दौरान जब docs invalid/missing हों।</li>
+                    <li class="muted"><strong>Freeze</strong>: जब account पहले से active था और temporarily restrict करना हो।</li>
                   </ul>
                 </details>
 
-                <h3>4) Impact des décisions sur les utilisateurs</h3>
+                <h3>4) Admin decisions का users पर असर</h3>
                 <ul>
-                  <li class="muted">Un centre <strong>approved</strong> peut publier sa fiche et recevoir des réservations.</li>
-                  <li class="muted">Un centre <strong>rejected</strong> peut voir un écran de rejet et des instructions de re-téléversement (si activé).</li>
-                  <li class="muted">Un centre <strong>frozen</strong> peut être redirigé vers un écran “compte gelé” et bloqué jusqu’au dégel.</li>
+                  <li class="muted"><strong>approved</strong> center listing publish कर सकता है और bookings ले सकता है।</li>
+                  <li class="muted"><strong>rejected</strong> center rejection screen देख सकता है और re-upload instructions (यदि enabled) पाता है।</li>
+                  <li class="muted"><strong>frozen</strong> center frozen screen पर redirect हो सकता है और actions block हो जाते हैं।</li>
                 </ul>
               </div>
             </details>
 
             <details class="policy-sec" id="s11">
-              <summary><span class="title">11) Sous-admin : gestion des centres par pays</span></summary>
+              <summary><span class="title">11) Sub-admin: देश-आधारित Center Management</span></summary>
               <div class="sec-body">
                 <p>
-                  Le rôle <strong>Sous-admin</strong> a un objectif similaire à Admin (vérifier les centres et agir),
-                  mais avec des permissions <strong>limitées à un pays</strong>. Le sous-admin ne voit et ne gère
-                  que les centres de son pays assigné.
+                  <strong>Sub-admin</strong> की भूमिका admin जैसी है, लेकिन permissions <strong>एक specific country</strong> तक सीमित होती हैं।
+                  Sub-admin केवल अपनी assigned country के centers देख/मैनेज कर सकता है।
                 </p>
 
                 <p>
-                  <span class="badge"><i></i>Sous-admin</span>
-                  <span class="badge"><i></i>Limité par pays</span>
-                  <span class="badge ok"><i></i>Approuver / Geler</span>
-                  <span class="badge warn"><i></i>Accès limité</span>
+                  <span class="badge"><i></i>Sub-admin</span>
+                  <span class="badge"><i></i>Country-scoped</span>
+                  <span class="badge ok"><i></i>Approve / Freeze</span>
+                  <span class="badge warn"><i></i>Limited access</span>
                 </p>
 
                 <div class="callout">
-                  <strong>Principe des permissions</strong>
+                  <strong>Permissions principle</strong>
                   <p class="muted" style="margin:0">
-                    Le pays du sous-admin est enregistré dans son compte.
-                    En fonction de ce pays, seuls les centres du même pays sont visibles et gérables.
+                    Sub-admin का country उसके अकाउंट में स्टोर होता है।
+                    उसी के आधार पर केवल उसी country के centers visible और manageable होते हैं।
                   </p>
                 </div>
 
-                <h3>1) Que peut faire un sous-admin ?</h3>
+                <h3>1) Sub-admin क्या कर सकता है?</h3>
                 <ul>
-                  <li>Voir les centres de son pays (En attente / Approuvés / Rejetés / Gelés via filtres).</li>
-                  <li>Ouvrir les détails et vérifier les documents.</li>
-                  <li>Actions possibles :
+                  <li>अपनी country के centers देखें (Pending / Approved / Rejected / Frozen filters)।</li>
+                  <li>Center details खोलकर verification documents review करें।</li>
+                  <li>Actions:
                     <ul>
-                      <li><strong>Approuver</strong></li>
-                      <li><strong>Rejeter avec raison</strong></li>
-                      <li><strong>Geler / Dégeler</strong></li>
-                      <li><strong>Demander un re-téléversement</strong></li>
+                      <li><strong>Approve</strong></li>
+                      <li><strong>Reject (reason सहित)</strong></li>
+                      <li><strong>Freeze / Unfreeze</strong></li>
+                      <li><strong>Document re-upload request</strong></li>
                     </ul>
                   </li>
                 </ul>
 
-                <h3>2) Ce qu’un sous-admin ne peut PAS faire</h3>
+                <h3>2) Sub-admin क्या नहीं कर सकता?</h3>
                 <ul>
-                  <li class="muted">Gérer des centres hors de son pays.</li>
-                  <li class="muted">Attribuer des rôles admin ou modifier d’autres permissions sous-admin (réservé à l’admin).</li>
+                  <li class="muted">अपनी country के बाहर के centers manage नहीं कर सकता।</li>
+                  <li class="muted">Admin roles assign करना या अन्य sub-admin permissions बदलना (admin-only)।</li>
                 </ul>
 
-                <h3>3) Étapes de vérification (workflow sous-admin)</h3>
+                <h3>3) Center review steps (Sub-admin workflow)</h3>
                 <ol>
-                  <li>Ouvrez la gestion des centres depuis le compte <strong>Sous-admin</strong>.</li>
-                  <li>Filtre <strong>En attente</strong> pour voir les nouvelles demandes dans votre pays.</li>
-                  <li>Ouvrez un centre et vérifiez les documents.</li>
-                  <li>Choisissez une action :
+                  <li>Sub-admin अकाउंट में centers management स्क्रीन खोलें।</li>
+                  <li><strong>Pending</strong> filter से नई center requests देखें।</li>
+                  <li>Center खोलें और documents review करें।</li>
+                  <li>Action चुनें:
                     <ul>
-                      <li><strong>Approuver</strong> si les documents sont valides.</li>
-                      <li><strong>Rejeter</strong> avec une raison si quelque chose manque/est invalide.</li>
-                      <li><strong>Demander un re-téléversement</strong> si de nouveaux fichiers suffisent.</li>
+                      <li>Docs valid हों तो <strong>Approve</strong>।</li>
+                      <li>Missing/invalid हो तो reason के साथ <strong>Reject</strong>।</li>
+                      <li>Updated files चाहिए तो <strong>Request re-upload</strong>।</li>
                     </ul>
                   </li>
-                  <li>Si nécessaire, utilisez <strong>Geler</strong> pour une restriction temporaire.</li>
+                  <li>जरूरत हो तो temporary restriction के लिए <strong>Freeze</strong> करें।</li>
                 </ol>
 
                 <details>
-                  <summary>Comment les décisions du sous-admin apparaissent au centre ?</summary>
+                  <summary>Center को updates कैसे दिखते हैं?</summary>
                   <div class="hr"></div>
                   <ul>
-                    <li class="muted">Les mises à jour de <code>verification_status</code> et/ou <code>account_status</code> s’appliquent après synchronisation.</li>
-                    <li class="muted">En cas de demande de re-téléversement, le centre voit des instructions et peut soumettre de nouveaux documents.</li>
+                    <li class="muted"><code>verification_status</code> और/या <code>account_status</code> updates sync के बाद तुरंत दिखते हैं।</li>
+                    <li class="muted">Re-upload request पर center instructions देखता है और नए documents submit कर सकता है।</li>
                   </ul>
                 </details>
 
                 <div class="callout">
-                  <strong>Conseil pro</strong>
+                  <strong>Professional tip</strong>
                   <p class="muted" style="margin:0">
-                    Donnez des raisons claires (ex. « Licence illisible » / « Document manquant ») pour accélérer la correction et réduire les échanges support.
+                    Clear reasons लिखें (जैसे “License not readable” / “Missing document”) ताकि fixes तेज़ हों और support back-and-forth कम हो।
                   </p>
                 </div>
               </div>
@@ -1448,45 +1445,45 @@
               <summary><span class="title">12) Notifications</span></summary>
               <div class="sec-body">
                 <p>
-                  L’application utilise des notifications (Firebase + notifications locales) pour :
-                  <strong>mises à jour de réservation</strong> et, selon les fonctionnalités activées, rappels de sessions.
+                  ऐप notifications (Firebase + local notifications) का उपयोग करता है:
+                  <strong>booking updates</strong> के लिए, और (enabled features पर निर्भर) session scheduling/reminders के लिए।
                 </p>
 
                 <ol>
-                  <li>Lors de la première utilisation, l’autorisation de notification peut être demandée.</li>
-                  <li>Si vous avez désactivé les notifications dans le système :
+                  <li>पहली बार उपयोग पर notification permission माँगी जा सकती है।</li>
+                  <li>अगर आपने system में notifications बंद कर दिए:
                     <ul>
-                      <li>Ouvrez Paramètres &gt; Applications &gt; Infinite Aura &gt; Notifications, puis réactivez.</li>
+                      <li>फोन Settings &gt; Apps &gt; Infinite Aura &gt; Notifications में जाकर enable करें।</li>
                     </ul>
                   </li>
                 </ol>
 
                 <details>
-                  <summary>Ouvrir directement les paramètres de notification</summary>
+                  <summary>App से सीधे notification settings खोलें</summary>
                   <div class="hr"></div>
                   <p class="muted">
-                    Le projet inclut une logique pour ouvrir l’écran système de notifications directement depuis l’application (surtout sur Android).
+                    प्रोजेक्ट में logic शामिल है जो ऐप के अंदर से सीधे system notification settings स्क्रीन खोल सकता है (विशेषकर Android पर)।
                   </p>
                 </details>
               </div>
             </details>
 
             <details class="policy-sec" id="s13">
-              <summary><span class="title">13) Corrections rapides & support</span></summary>
+              <summary><span class="title">13) Quick Fixes और Support</span></summary>
               <div class="sec-body">
-                <h3>Problèmes courants</h3>
+                <h3>आम समस्याएँ</h3>
                 <ul>
-                  <li><strong>OTP non reçu :</strong> vérifier Spam, utiliser le dernier code, confirmer l’e-mail.</li>
-                  <li><strong>Réservation non visible côté tuteur :</strong> actualiser, vérifier la connexion et laisser le temps à la synchronisation.</li>
-                  <li><strong>Lien Maps invalide :</strong> utiliser « Utiliser la position actuelle » ou coller un lien Google Maps http/https valide.</li>
-                  <li><strong>Pas de notifications :</strong> activer l’autorisation dans les paramètres système, puis rouvrir l’app.</li>
+                  <li><strong>OTP नहीं आया:</strong> Spam देखें, latest code इस्तेमाल करें, और ईमेल सही है या नहीं चेक करें।</li>
+                  <li><strong>Guardian के लिए booking नहीं दिख रही:</strong> स्क्रीन refresh करें, sign in सुनिश्चित करें, और sync के लिए थोड़ा समय दें।</li>
+                  <li><strong>Invalid Maps link:</strong> “Use current location” इस्तेमाल करें या valid http/https Google Maps लिंक पेस्ट करें।</li>
+                  <li><strong>Notifications नहीं आ रहीं:</strong> system settings में notifications enable करें, फिर ऐप reopen करें।</li>
                 </ul>
 
                 <div class="callout">
                   <strong>Contact</strong>
                   <p class="muted" style="margin:0">
-                    E-mail support/privacité : <strong>app.asd.cure@gmail.com</strong><br/>
-                    (Utilisez un sujet clair : Support / Réservation / Compte / Vérification)
+                    Support/Privacy email: <strong>app.asd.cure@gmail.com</strong><br/>
+                    (Clear subject लिखें: Support / Booking / Account / Verification)
                   </p>
                 </div>
               </div>
@@ -1500,14 +1497,14 @@
     </div>
 
     <div class="footer">
-      <strong>Remarque :</strong>
+      <strong>नोट:</strong>
       <p class="muted" style="margin-top:8px">
-        Ce manuel a été rédigé pour correspondre aux flux réellement implémentés dans le projet
-        (Inscription/Connexion avec OTP, Annuaire des centres + réservation, Gestion des réservations côté centre,
-        Publication/Masquage de la fiche publique, Performance et Archive).
+        यह मैनुअल प्रोजेक्ट में लागू वास्तविक flows के अनुसार लिखा गया है
+        (Register/Login with OTP, Centers Directory + Booking, Center Booking Management, Public Center Listing publish/hide,
+        Performance, और Archive)।
       </p>
       <p class="muted" style="margin:0">
-        © <span id="year"></span> <strong>Infinite Aura</strong>. Tous droits réservés.
+        © <span id="year"></span> <strong>Infinite Aura</strong>. सर्वाधिकार सुरक्षित।
       </p>
     </div>
   </div>
