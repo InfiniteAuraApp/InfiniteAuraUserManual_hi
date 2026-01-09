@@ -808,153 +808,170 @@
               </div>
             </details>
 
-            <details class="policy-sec" id="s5a">
-              <summary><span class="title">5-A) नई सेशन बनाना</span></summary>
-              <div class="sec-body">
-                <p>
-                  <strong>New Session</strong> प्रोजेक्ट की core assessment स्क्रीन है।
-                  एक session में <strong>photo</strong>, <strong>questionnaire answers</strong>, और (optional) <strong>therapies</strong> एवं <strong>activities</strong> शामिल होते हैं।
-                  Save करने पर scores calculate होते हैं और results स्क्रीन खुलती है।
-                </p>
+<details class="policy-sec" id="s5a">
+  <summary><span class="title">5-A) नई सेशन बनाना</span></summary>
+  <div class="sec-body">
+    <p>
+      <strong>नई सेशन</strong> स्क्रीन सिस्टम के भीतर एक मूल्यांकन सेशन बनाने के लिए उपयोग होती है।
+      परिणाम तीन भागों पर निर्भर करता है: <strong>फोटो विश्लेषण</strong>, <strong>प्रश्नावली</strong> और <strong>गतिविधियाँ</strong>।
+      विश्लेषण चलाने के बाद सेशन सेव होता है और परिणाम स्क्रीन खुलती है।
+    </p>
 
-                <p>
-                  <span class="badge"><i></i>Photo analysis</span>
-                  <span class="badge"><i></i>Questionnaire</span>
-                  <span class="badge bad"><i></i>Activities</span>
-                  <span class="badge ok"><i></i>Analyze &amp; Save</span>
-                </p>
+    <p>
+      <span class="badge"><i></i>फोटो विश्लेषण</span>
+      <span class="badge"><i></i>प्रश्नावली</span>
+      <span class="badge"><i></i>गतिविधियाँ</span>
+      <span class="badge ok"><i></i>विश्लेषण फिर सेव</span>
+    </p>
 
-                <div class="callout">
-                  <strong>इस स्क्रीन तक कैसे पहुँचें?</strong>
-                  <p class="muted" style="margin:0">
-                    <strong>Individual Details</strong> से <strong>Start new session</strong> दबाएँ।
-                  </p>
-                </div>
+    <div class="callout">
+      <strong>मैं इस स्क्रीन तक कैसे पहुँचूँ?</strong>
+        व्यक्ति विवरण स्क्रीन से नई सेशन शुरू करें चुनें।
+      </p>
+    </div>
 
-                <h3>1) Session फोटो जोड़ें (photo analysis के लिए आवश्यक)</h3>
-                <ol>
-                  <li><strong>Capture photo</strong> दबाएँ।</li>
-                  <li>Source चुनें: <strong>Camera</strong> या <strong>Gallery</strong>।</li>
-                  <li>फोटो चुनने के बाद सिस्टम फोटो का analysis करता है।</li>
-                </ol>
+    <h3>पहला: सेशन के लिए फोटो जोड़ना (आवश्यक)</h3>
+    <ol>
+      <li>फोटो चुनने का विकल्प दबाएँ।</li>
+      <li>स्रोत चुनें: <strong>कैमरा</strong> या <strong>गैलरी</strong>।</li>
+      <li>चेहरा पहचानने के लिए फोटो की जाँच होती है; यदि कोई चेहरा न मिले तो दूसरी फोटो चुनें या अधिक स्पष्ट फोटो लें।</li>
+    </ol>
 
-                <details>
-                  <summary>अगर face detect नहीं हो?</summary>
-                  <div class="hr"></div>
-                  <p class="muted">
-                    यदि image में स्पष्ट face नहीं है, तो “No face found” जैसा संदेश आ सकता है।
-                    दूसरा फोटो चुनें या clearer photo लें।
-                  </p>
-                </details>
+  <h3>दूसरा: फोटो का संदर्भ चुनना</h3>
+  <ol>
+    <li>फोटो संदर्भ केवल <strong>फोटो लेते समय</strong> व्यक्ति की स्थिति का वर्णन है, स्थायी मूल्यांकन नहीं।</li>
+    <li>फोटो लेते समय दिख रहे व्यवहार के अनुसार <strong>एक मान</strong> चुनें।</li>
+    <li>विकल्पों के अर्थ:
+      <ul>
+        <li><code>सामान्य</code>: सामान्य सहयोग, बिना स्पष्ट डर या स्पष्ट अस्वीकार के, भले ही चेहरे के भाव सामान्य हों।</li>
+        <li><code>शर्मीला</code>: शर्मीलापन या कैमरे की ओर देखने से बचना, लेकिन सामान्य रूप से सहयोगी रहना।</li>
+        <li><code>डर</code>: फोटो लेते समय डर के स्पष्ट संकेत जैसे बहुत तनाव, रोना, अत्यधिक बेचैनी, या डर के कारण दूर जाने की कोशिश।</li>
+        <li><code>प्रतिक्रिया देने में अनिच्छुक</code>: फोटो लेने का स्पष्ट विरोध या प्रतिरोध जैसे चेहरा/फोन हटाना, हाथ से चेहरा ढकना, या फोटो लेने न देना।</li>
+      </ul>
+    </li>
+    <li>यदि स्थिति स्पष्ट न हो, तो <code>सामान्य</code> चुनें।</li>
+    <li>यदि विकल्प फोटो विश्लेषण परिणामों से टकराते हों तो ऐप कुछ विकल्पों को स्वतः सीमित कर सकता है (सिस्टम की सत्यापन लॉजिक के अनुसार)।</li>
+  </ol>
 
-                <h3>2) Questionnaire भरें</h3>
-                <ol>
-                  <li>आपको प्रश्नों की सूची दिखेगी।</li>
-                  <li>हर प्रश्न के लिए 1 से 5 तक स्कोर चुनें।</li>
-                  <li>अधिक accurate results के लिए सभी required questions complete करें।</li>
-                </ol>
+  <h3>तीसरा: प्रश्नावली भरना</h3>
+    <ol>
+      <li>1 से 5 तक अंकों में प्रश्नों के उत्तर चुनें।</li>
+      <li><strong>मूल शर्त:</strong> विश्लेषण चलाने से पहले कम से कम एक प्रश्न का उत्तर देना आवश्यक है।</li>
+      <li>सभी प्रश्न पूरे करने से परिणाम अधिक सटीक होता है।</li>
+    </ol>
 
-                <h3>3) (Optional) Session में therapies जोड़ें</h3>
-                <ol>
-                  <li><strong>Therapies</strong> खोलें।</li>
-                  <li>therapy को include करने के लिए switch enable करें।</li>
-                  <li>हर therapy के लिए आप भर सकते हैं:
-                    <ul>
-                      <li><strong>Goal</strong></li>
-                      <li><strong>Notes</strong></li>
-                      <li><strong>Effectiveness</strong> (1–5)</li>
-                    </ul>
-                  </li>
-                </ol>
+    <h3>चौथा: सेशन में गतिविधियाँ जोड़ना (आवश्यक)</h3>
+  <ol>
+    <li><strong>गतिविधियाँ</strong> अनुभाग से कम से कम एक गतिविधि चुनें।</li>
+    <li>हर गतिविधि के लिए <strong>दोहराव/दिन</strong> दर्ज करें ताकि वह <strong>1 या अधिक</strong> हो।</li>
+    <li>गतिविधि के लिए वैकल्पिक नोट्स जोड़े जा सकते हैं।</li>
+    <li><strong>मूल शर्त:</strong> यदि कम से कम एक गतिविधि दोहराव/दिन (≥ 1) के साथ नहीं चुनी गई, तो विश्लेषण नहीं चलाया जा सकता।</li>
+  </ol>
 
-                <h3>4) Activities जोड़ें</h3>
-                <ol>
-                  <li><strong>Activities</strong> से activity चुनें।</li>
-                  <li>सेट करें:
-                    <ul>
-                      <li><strong>Repeats per day</strong></li>
-                      <li><strong>Notes</strong> (optional)</li>
-                    </ul>
-                  </li>
-                  <li><strong>Add activity</strong> दबाकर session list में जोड़ें।</li>
-                  <li>ज़रूरत हो तो activity remove भी कर सकते हैं।</li>
-                </ol>
+    <h3>पाँचवाँ: विश्लेषण चलाना</h3>
+  <ol>
+    <li><strong>विश्लेषण</strong> बटन दबाएँ।</li>
+    <li>निम्न मान गणना किए जाते हैं:
+      <ul>
+        <li><strong>फोटो स्कोर</strong> (0–100)</li>
+        <li><strong>प्रश्नावली स्कोर</strong> (0–100)</li>
+        <li><strong>गतिविधियाँ स्कोर</strong> (0–100)</li>
+        <li><strong>कुल स्कोर</strong> (0–100)
+        </li>
+      </ul>
+    </li>
+  </ol>
 
-                <h3>5) Save करें और results खोलें</h3>
-                <ol>
-                  <li><strong>Analyze</strong> दबाएँ।</li>
-                  <li>Session scores के साथ सेव होता है:
-                    <ul>
-                      <li><strong>Photo score</strong></li>
-                      <li><strong>Questionnaire score</strong></li>
-                      <li><strong>Activities score</strong></li>
-                      <li><strong>Combined score</strong></li>
-                    </ul>
-                  </li>
-                  <li>Save के बाद आप <strong>Session Results</strong> पर redirect हो जाते हैं।</li>
-                </ol>
+    <h3>छठा: (खाते के प्रकार के अनुसार) सेशन में थेरपी जोड़ना</h3>
+  <ol>
+    <li><strong>थेरपी</strong> अनुभाग केवल सिस्टम में अधिकृत खातों के लिए दिखाई दे सकता है।</li>
+    <li>सेशन के भीतर थेरपी सक्रिय करने पर आप दर्ज कर सकते हैं:
+      <ul>
+        <li><strong>लक्ष्य</strong> (वैकल्पिक)</li>
+        <li><strong>नोट्स</strong> (वैकल्पिक)</li>
+        <li><strong>प्रभावशीलता</strong> (1–5) थेरपी चुनने पर यह बताने के लिए आवश्यक कि यह कितनी प्रभावी है</li>
+      </ul>
+    </li>
+  </ol>
 
-                <div class="callout">
-                  <strong>Security note (project-related)</strong>
-                  <p class="muted" style="margin:0">
-                    Session फोटो और questionnaire answers को प्रोजेक्ट में securely handle किया जाता है (authorized viewers के लिए encryption/decryption),
-                    इसलिए results खोलते समय थोड़ा extra loading time दिख सकता है।
-                  </p>
-                </div>
-              </div>
-            </details>
+    <h3>अंत में: सेशन सेव करें और परिणाम खोलें</h3>
+  <ol>
+    <li>विश्लेषण सफल होने के बाद <strong>सेव</strong> दबाएँ।</li>
+    <li>सेशन मुख्य परिणाम फ़ील्ड्स के साथ सेव होता है, इसके अतिरिक्त:</li>
+    <li>सेव करने के बाद <strong>व्यक्ति की वर्तमान सेशन</strong> स्क्रीन सीधे खुलती है।</li>
+  </ol>
+  </div>
+</details>
 
-            <details class="policy-sec" id="s5b">
-              <summary><span class="title">5-B) सेशन परिणाम</span></summary>
-              <div class="sec-body">
-                <p>
-                  <strong>Session Results</strong> सेव करने के बाद सेशन की जानकारी दिखाता है: scores, session photo (यदि हो),
-                  और questionnaire answers <strong>read-only</strong> मोड में, साथ ही therapies और activities।
-                </p>
+<details class="policy-sec" id="s5b"> 
+  <summary><span class="title">5-B) सेशन परिणाम</span></summary>
+  <div class="sec-body">
+    <p>
+      <strong>सेशन परिणाम</strong> स्क्रीन सेव होने के बाद सेशन के विवरण दिखाती है: स्कोर, फोटो डेटा (यदि उपलब्ध हो),
+      और प्रश्नावली के उत्तर, साथ ही गतिविधियाँ (और सेशन में जोड़ा गया हो तो थेरपी दिखाई दे सकती है)।
+      यहाँ डेटा केवल देखने के लिए है और परिणाम स्क्रीन से सेव किए गए सेशन के परिणाम बदले नहीं जाते।
+    </p>
 
-                <p>
-                  <span class="badge"><i></i>Results</span>
-                  <span class="badge"><i></i>Session फोटो</span>
-                  <span class="badge warn"><i></i>Questionnaire answers</span>
-                  <span class="badge ok"><i></i>Therapies &amp; Activities</span>
-                </p>
+    <p>
+      <span class="badge"><i></i>कुल स्कोर</span>
+      <span class="badge"><i></i>स्कोर विवरण</span>
+      <span class="badge"><i></i>प्रश्नावली</span>
+      <span class="badge"><i></i>गतिविधियाँ</span>
+    </p>
 
-                <h3>Results कैसे खोलें?</h3>
-                <ol>
-                  <li><strong>Individual Details</strong> खोलें।</li>
-                  <li>Sessions list में किसी session पर टैप करें।</li>
-                  <li><strong>Session Results</strong> खुल जाएगा।</li>
-                </ol>
+    <h3>सेशन परिणाम कैसे खोलें?</h3>
+    <ol>
+      <li><strong>व्यक्ति विवरण</strong> खोलें।</li>
+      <li><strong>सेशन्स</strong> सूची से आवश्यक सेशन चुनें।</li>
+      <li><strong>सेशन परिणाम</strong> स्क्रीन खुलती है।</li>
+    </ol>
 
-                <h3>आप क्या देखेंगे?</h3>
-                <ol>
-                  <li><strong>Top section</strong>: session date/time और summary।</li>
-                  <li><strong>Scores</strong>: Photo / Questionnaire / Activities / Combined (0–100)।</li>
-                  <li><strong>Session photo</strong> (यदि सेव है): authorized users के लिए load + decrypt होने के बाद दिखेगा।</li>
-                  <li><strong>Questionnaire answers</strong>: प्रति प्रश्न (1–5) और lock icon <strong>🔒</strong> (read-only)।</li>
-                  <li><strong>Therapies</strong>: goal, notes, effectiveness।</li>
-                  <li><strong>Activities</strong>: repeats/day और notes (यदि हों)।</li>
-                </ol>
+    <h3>परिणामों में दिखने वाली सामग्री</h3>
+    <ol>
+      <li><strong>सेशन सारांश</strong>: तारीख और समय और एक संक्षिप्त सारांश।</li>
+      <li><strong>स्कोर</strong> (0–100):
+        <ul>
+          <li><strong>फोटो स्कोर</strong></li>
+          <li><strong>प्रश्नावली स्कोर</strong></li>
+          <li><strong>गतिविधियाँ स्कोर</strong></li>
+          <li><strong>कुल स्कोर</strong> और सिस्टम में उपयोग किए गए वज़न (फोटो विश्लेषण 0.35, प्रश्नावली 0.35, गतिविधियाँ 0.30)।</li>
+        </ul>
+      </li>
+      <li><strong>गतिविधियाँ</strong>:
+        <ul>
+          <li>सेशन में जोड़ी गई गतिविधियों की सूची दिखाना।</li>
+          <li>गतिविधियों की संख्या और उपलब्ध होने पर कुल दोहराव दिखाना।</li>
+        </ul>
+      </li>
+      <li><strong>प्रश्नावली</strong>:
+        <ul>
+          <li>केवल देखने के लिए 1–5 मानों के साथ प्रश्नावली उत्तर दिखाना।</li>
+        </ul>
+      </li>
+      <li><strong>थेरपी</strong> (यदि सेशन में जोड़ी गई हों):
+        <ul>
+          <li>थेरपी आइटम लक्ष्य, नोट्स और प्रभावशीलता के साथ दिखते हैं यदि जोड़े गए हों।</li>
+        </ul>
+      </li>
+    </ol>
 
-                <details>
-                  <summary>कभी-कभी session photo क्यों नहीं दिखता?</summary>
-                  <div class="hr"></div>
-                  <ul>
-                    <li class="muted">Session बिना photo के सेव हुआ हो सकता है।</li>
-                    <li class="muted">Load/decrypt के दौरान delay हो सकता है।</li>
-                    <li class="muted">Current account के पास permission/key नहीं हो (sharing logic पर निर्भर)।</li>
-                  </ul>
-                </details>
+    <details>
+      <summary>सेशन की फोटो कब नहीं दिख सकती?</summary>
+      <div class="hr"></div>
+      <ul>
+        <li class="muted">सेशन बिना देखने योग्य फोटो के सेव हो सकता है।</li>
+        <li class="muted">सिस्टम की सुरक्षा व्यवस्था के अनुसार फोटो लोड/डिकोड होने में देरी हो सकती है।</li>
+        <li class="muted">शेयरिंग और अनुमतियों के लॉजिक के अनुसार वर्तमान खाते के लिए सामग्री देखने की अनुमति उपलब्ध न हो सकती है।</li>
+      </ul>
+    </details>
 
-                <div class="callout">
-                  <strong>Results का अन्य स्क्रीन से संबंध</strong>
-                  <p class="muted" style="margin:0">
-                    Session results सीधे <strong>Individual Details</strong> (sessions list) से linked हैं,
-                    और जहाँ enabled हो वहाँ <strong>Status</strong> summaries और performance analytics में उपयोग हो सकते हैं।
-                  </p>
-                </div>
-              </div>
-            </details>
+    <div class="callout">
+      अन्य स्क्रीन के साथ परिणामों का संबंध
+        सेशन परिणाम व्यक्ति विवरण में सेशन्स सूची से जुड़े होते हैं, और खाते की अनुमतियों के अनुसार प्रदर्शन गणनाओं और रिपोर्टों में शामिल होते हैं।
+    </div>
+  </div>
+</details>
+
 
             <details class="policy-sec" id="s5c">
               <summary><span class="title">5-C) Guardian: Centers Directory और Booking Request भेजें</span></summary>
@@ -1586,3 +1603,4 @@
 
 </body>
 </html>
+
